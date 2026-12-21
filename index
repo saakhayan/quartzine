@@ -1,0 +1,1377 @@
+        <div class="cp-doc reveal">
+          <div class="cp-head"><div class="logo"><span class="logo-k">К</span>ВАРЦИТ</div><div class="cp-meta">КП № 045<br>от 10.03.2025</div></div>
+          <div class="cp-title">Ремонт квартиры 62 м² под ключ</div>
+          <div class="cp-sub">ЖК «Северный», Москва · Срок: 2,5 месяца · Гарантия 5 лет</div>
+          <table class="cp-table">
+            <thead><tr><th>Этап</th><th>Срок</th><th>Стоимость, ₽</th></tr></thead>
+            <tbody>
+              <tr><td>Демонтаж</td><td>3 дня</td><td>90 000</td></tr>
+              <tr><td>Стяжка и разводка</td><td>10 дней</td><td>160 000</td></tr>
+              <tr><td>Штукатурка</td><td>11 дней</td><td>150 000</td></tr>
+              <tr><td>Чистовая отделка</td><td>24 дня</td><td>120 000</td></tr>
+              <tr class="cp-total"><td>Итого</td><td>2,5 мес</td><td>607 950</td></tr>
+            </tbody>
+          </table>
+          <div class="cp-guarantee"><strong>Гарантия 5 лет.</strong> Регламент рекламаций: выезд в течение 24 часов, акт, устранение за наш счёт.</div>
+          <div class="cp-sign"><div>Исполнитель: ИП Иванов И.И.<div class="cp-sign-line" style="margin-top:24px;"></div></div><div>Заказчик:<div class="cp-sign-line" style="margin-top:24px;"></div></div></div>
+        </div>
+        <div style="text-align:center;margin-top:32px;">
+          <a href="#" class="btn btn--ghost" onclick="event.preventDefault();">Скачать образец КП</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--graphite" id="contact">
+      <div class="container">
+        <div class="cta-grid">
+          <div class="cta-copy reveal">
+            <div class="eyebrow">Контакты</div>
+            <h2>Начните с расчёта — это бесплатно</h2>
+            <p>После заявки вы сразу получите расчёт и презентацию — автоматически. Свяжемся в течение 24 часов, уточним детали и договоримся о замере.</p>
+            <div class="cta-contacts">
+              <a href="tel:+74950000000">+7 (495) 000-00-00</a>
+              <a href="mailto:hello@kvarcit.ru">hello@kvarcit.ru</a>
+              <span style="color:rgba(255,255,255,.55);">Москва и Московская область</span>
+            </div>
+          </div>
+          <form class="form reveal" id="cta-form" novalidate>
+            <div class="field"><label for="name">Имя</label><input type="text" id="name" name="name" placeholder="Как к вам обращаться" autocomplete="name"></div>
+            <div class="field"><label for="phone">Телефон</label><input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel"></div>
+            <div class="field field--full"><label for="area">Метраж, м²</label><input type="number" id="area" name="area" placeholder="Например, 62" min="1" step="1" inputmode="numeric"></div>
+            <button type="submit" class="btn field--full">Рассчитать ремонт</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <p class="form-note">Нажимая кнопку, вы соглашаетесь с политикой обработки персональных данных.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="page" id="page-contractors">
+    <span id="contractors"></span>
+    <div class="page-hero">
+      <div class="container">
+        <a href="#home" class="breadcrumb" data-nav="home">← На главную</a>
+        <div class="eyebrow" style="color:var(--amber);margin-top:8px;">Исполнителям</div>
+        <h1>Кварцит Бригада: работа — на ваших условиях</h1>
+        <p>Мы ищем заказы и платим по этапам. Вы просто делаете работу — и выбираете, как с нами сотрудничать.</p>
+      </div>
+    </div>
+
+    <section class="section section--stone" id="brigade">
+      <div class="container">
+        <div class="brigade-grid reveal">
+          <div class="brigade-photo">
+            <img src="https://i.ibb.co/XxnFkgSy/image.jpg" alt="Руководитель проекта с лазерным уровнем на объекте" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('no-img')" loading="lazy">
+            <div class="brigade-photo-fallback">Фото: руководитель проекта на объекте</div>
+          </div>
+          <div class="brigade-info">
+            <h3>Как это устроено</h3>
+            <p>Мы берём на себя поиск заказов, договор и организацию. Вы — делаете работу. Оплата по этапам, рейтинг, форматы сотрудничества на выбор.</p>
+            <ul class="benefits">
+              <li class="benefit">Заказы находят вас сами</li>
+              <li class="benefit">Оплата по этапам зафиксирована в договоре</li>
+              <li class="benefit">Организация — на нас</li>
+              <li class="benefit">Рейтинг и отзывы работают на вас</li>
+              <li class="benefit">Формат можно менять</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="formats-grid reveal">
+          <div class="format"><h4>На проект</h4><p>Вести объект от демонтажа до сдачи.</p></div>
+          <div class="format"><h4>На этап</h4><p>Один этап — стяжка, плитка, малярка. Оплата по приёмке.</p></div>
+          <div class="format"><h4>Разовая задача</h4><p>Выезд на несколько дней.</p></div>
+          <div class="format"><h4>Партнёрство</h4><p>Взаимный обмен заказами.</p></div>
+        </div>
+
+        <div class="reveal" style="margin-bottom:32px;">
+          <h3 style="font-size:1.2rem;font-weight:700;color:var(--graphite);margin-bottom:16px;">Примеры профилей мастеров</h3>
+          <div class="master-list">
+            <div class="master-card">
+              <div class="master-avatar">М</div>
+              <div class="master-info">
+                <h4>Михаил Иванов</h4>
+                <div class="master-info-meta"><span>Электрик</span><span class="master-rating">★ 4.9</span><span>Закрыто 37 этапов</span></div>
+              </div>
+              <button class="btn btn--ghost btn--sm" data-open-modal="modal-master-1" type="button">Смотреть профиль</button>
+            </div>
+            <div class="master-card">
+              <div class="master-avatar">О</div>
+              <div class="master-info">
+                <h4>Ольга Петрова</h4>
+                <div class="master-info-meta"><span>Плиточник</span><span class="master-rating">★ 4.9</span><span>Закрыто 28 этапов</span></div>
+              </div>
+              <button class="btn btn--ghost btn--sm" data-open-modal="modal-master-2" type="button">Смотреть профиль</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="brigade-form reveal">
+          <h3>Войти в базу</h3>
+          <p>Оставьте контакты — свяжемся в течение 24 часов.</p>
+          <form class="form form--light" id="brigade-form" novalidate>
+            <div class="field"><label for="b-name">Имя</label><input type="text" id="b-name" name="name" placeholder="Как к вам обращаться"></div>
+            <div class="field"><label for="b-phone">Телефон</label><input type="tel" id="b-phone" name="phone" placeholder="+7 (___) ___-__-__"></div>
+            <div class="field"><label for="b-spec">Специальность</label>
+              <select id="b-spec" name="spec">
+                <option value="">Выберите</option>
+                <option>Отделочник</option><option>Плиточник</option><option>Электрик</option>
+                <option>Сантехник</option><option>Штукатур</option><option>Маляр</option>
+                <option>Плотник</option><option>Прораб</option><option>Разнорабочий</option>
+              </select>
+            </div>
+            <div class="field"><label for="b-city">Город</label><input type="text" id="b-city" name="city" placeholder="Москва"></div>
+            <div class="field field--full">
+              <label>Формат</label>
+              <div class="chips" id="b-format">
+                <button type="button" class="chip" data-format="project">На проект</button>
+                <button type="button" class="chip" data-format="stage">На этап</button>
+                <button type="button" class="chip" data-format="task">Разовая задача</button>
+                <button type="button" class="chip" data-format="partner">Партнёрство</button>
+              </div>
+            </div>
+            <button type="submit" class="btn field--full">Войти в базу</button>
+            <p class="form-status" id="brigade-form-status" role="status" aria-live="polite"></p>
+            <p class="form-note">Нажимая кнопку, вы соглашаетесь с политикой обработки персональных данных.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="page" id="page-partners">
+    <div class="page-hero">
+      <div class="container">
+        <a href="#home" class="breadcrumb" data-nav="home">← На главную</a>
+        <div class="eyebrow" style="color:var(--amber);margin-top:8px;">Партнёрам</div>
+        <h1>Два сценария — один стандарт</h1>
+        <p>Работаем и с теми, кому нужен исполнитель, и с теми, кто ищет подрядчика.</p>
+      </div>
+    </div>
+
+    <section class="section section--stone" id="partners">
+      <div class="container">
+        <div class="partners-grid">
+          <div class="partner reveal">
+            <h3>Владельцам объектов</h3>
+            <p>Оставьте заявку — в течение минуты получите расчёт и короткую презентацию наших работ автоматически.</p>
+            <button class="btn" data-open-modal="modal-partner-2" type="button">Получить презентацию</button>
+          </div>
+          <div class="partner reveal">
+            <h3>Исполнителям</h3>
+            <p>Подали заявку в Бригаду — подходящие объекты приходят сами: мы приглашаем только тех, кому подходит.</p>
+            <button class="btn" data-open-modal="modal-partner-1" type="button">Разместить заказ</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="page" id="page-cabinet">
+    <div class="page-hero">
+      <div class="container">
+        <a href="#home" class="breadcrumb" data-nav="home">← На главную</a>
+        <div class="eyebrow" style="color:var(--amber);margin-top:8px;">Личный кабинет · демо</div>
+        <h1>Весь ремонт — в одном окне</h1>
+        <p>Вы видите то же, что и руководитель проекта: сроки, деньги, качество — в реальном времени. Это демо-макет будущего личного кабинета.</p>
+      </div>
+    </div>
+
+    <section class="section section--stone" id="cabinet">
+      <div class="container">
+        <div class="cabinet reveal">
+          <div class="cabinet-tabs" role="tablist" aria-label="Разделы личного кабинета">
+            <button class="cabinet-tab" role="tab" aria-selected="true" data-tab="objects">Объекты</button>
+            <button class="cabinet-tab" role="tab" aria-selected="false" data-tab="gantt">Ход проекта</button>
+            <button class="cabinet-tab" role="tab" aria-selected="false" data-tab="estimate">Смета</button>
+            <button class="cabinet-tab" role="tab" aria-selected="false" data-tab="chat">Переписка</button>
+            <button class="cabinet-tab" role="tab" aria-selected="false" data-tab="materials">Материалы</button>
+            <button class="cabinet-tab" role="tab" aria-selected="false" data-tab="team">Исполнители</button>
+            <button class="cabinet-tab" role="tab" aria-selected="false" data-tab="docs">Документы</button>
+          </div>
+
+          <div class="cabinet-panel active" data-panel="objects" role="tabpanel">
+            <div class="object-list">
+              <div class="object"><div><h4>Квартира 62 м² · ЖК «Северный»</h4><div class="object-meta">Этап 3 из 5 · Штукатурка · Дедлайн 04.04</div></div><span class="object-status work">В работе</span></div>
+              <div class="object"><div><h4>Дом 140 м² · КП «Лесная поляна»</h4><div class="object-meta">Этап 4 из 5 · Внутренняя отделка · Дедлайн 14.07</div></div><span class="object-status work">В работе</span></div>
+              <div class="object"><div><h4>Офис 95 м² · БЦ «Сити»</h4><div class="object-meta">Этап 2 завершён, ожидает вашего согласования</div></div><span class="object-status wait">Ожидает согласования</span></div>
+              <div class="object"><div><h4>Студия 28 м² · ул. Лесная</h4><div class="object-meta">Объект сдан 22.05. Гарантия 5 лет</div></div><span class="object-status done">Сдан</span></div>
+            </div>
+          </div>
+
+          <div class="cabinet-panel" data-panel="gantt" role="tabpanel">
+            <div class="gantt-legend"><span><i class="l-plan"></i> План</span><span><i class="l-fact"></i> Факт</span><span><i class="l-over"></i> Отклонение по стоимости</span><span><i class="l-delay"></i> Просрочка</span></div>
+            <div class="gantt">
+              <div class="gantt-row"><div class="gantt-label">Демонтаж</div><div class="gantt-track"><div class="gantt-bar plan" style="left:0%;width:14%"></div><div class="gantt-bar fact" style="left:0%;width:14%"></div></div><div class="gantt-meta">12.03 – 14.03</div></div>
+              <div class="gantt-row"><div class="gantt-label">Стяжка и разводка</div><div class="gantt-track"><div class="gantt-bar plan" style="left:14%;width:18%"></div><div class="gantt-bar fact" style="left:14%;width:19%"></div></div><div class="gantt-meta">15.03 – 24.03</div></div>
+              <div class="gantt-row"><div class="gantt-label">Штукатурка</div><div class="gantt-track"><div class="gantt-bar plan" style="left:32%;width:16%"></div><div class="gantt-bar overrun" style="left:32%;width:16%"></div></div><div class="gantt-meta">25.03 – 04.04 · +2%</div></div>
+              <div class="gantt-row"><div class="gantt-label">Чистовая отделка</div><div class="gantt-track"><div class="gantt-bar plan" style="left:48%;width:28%"></div><div class="gantt-bar delay" style="left:48%;width:22%"></div></div><div class="gantt-meta">05.04 – 28.04</div></div>
+              <div class="gantt-row"><div class="gantt-label">Сдача</div><div class="gantt-track"><div class="gantt-bar plan" style="left:76%;width:10%"></div></div><div class="gantt-meta">29.04 – 22.05</div></div>
+            </div>
+          </div>
+
+          <div class="cabinet-panel" data-panel="estimate" role="tabpanel">
+            <div class="cab-progress"><div class="cab-progress-head"><span>Освоение бюджета</span><strong>65%</strong></div><div class="cab-progress-bar"><div class="cab-progress-fill" style="width:65%"></div></div></div>
+            <table class="estimate-table">
+              <thead><tr><th>Этап</th><th>План, ₽</th><th>Факт, ₽</th><th>Отклонение</th></tr></thead>
+              <tbody>
+                <tr><td>Демонтаж</td><td>90 000</td><td>88 000</td><td>−2,2%</td></tr>
+                <tr><td>Стяжка и разводка</td><td>160 000</td><td>163 000</td><td>+1,9%</td></tr>
+                <tr><td>Штукатурка</td><td>150 000</td><td>153 000</td><td>+2,0%</td></tr>
+                <tr><td>Чистовая отделка</td><td>120 000</td><td>0</td><td>—</td></tr>
+                <tr class="grand-row"><td>Итого</td><td>520 000</td><td>404 000</td><td>+1,2%</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="cabinet-panel" data-panel="chat" role="tabpanel">
+            <div class="chat">
+              <div class="msg in">
+                <span class="msg-meta">Алексей, руководитель проекта · 12.03, 09:14</span>
+                Начали демонтаж. Вскрыли перегородку — под ней старая разводка, фото прикладываю.
+                <span class="msg-attach"><img src="https://i.ibb.co/WvbsRymr/image.jpg" alt="Фото скрытых работ: коммуникации в полу" referrerpolicy="no-referrer" loading="lazy"></span>
+              </div>
+              <div class="msg out"><span class="msg-meta">Вы · 12.03, 09:40</span>Принято, спасибо. Действуйте по плану.</div>
+              <div class="msg in"><span class="msg-meta">Алексей, руководитель проекта · 19.03, 18:02</span>Скрытые работы приняты, зафиксировали на фото. Через 3 дня можно продолжать.<span class="msg-photo">Акт скрытых работ · PDF</span></div>
+              <div class="msg in"><span class="msg-meta">Алексей, руководитель проекта · 04.04, 17:30</span>Штукатурка принята. Перепад 1,6 мм на 2 м — в норме.</div>
+              <div class="msg out"><span class="msg-meta">Вы · 04.04, 17:55</span>Отлично, продолжаем.</div>
+            </div>
+          </div>
+
+          <div class="cabinet-panel" data-panel="materials" role="tabpanel">
+            <div class="materials-grid">
+              <div class="material"><span class="material-cat">Плитка</span><h4>Санузел, 28 м²</h4><span class="material-shop">Леруа Мерлен · Петрович</span><div class="material-variants"><div class="variant"><span>Эконом</span><span class="variant-price">от 890 ₽/м²</span></div><div class="variant"><span>Стандарт</span><span class="variant-price">от 1 450 ₽/м²</span></div><div class="variant"><span>Премиум</span><span class="variant-price">от 2 900 ₽/м²</span></div></div></div>
+              <div class="material"><span class="material-cat">Краска</span><h4>Стены, 120 м²</h4><span class="material-shop">ВсеИнструменты</span><div class="material-variants"><div class="variant"><span>Эконом</span><span class="variant-price">от 380 ₽/л</span></div><div class="variant"><span>Стандарт</span><span class="variant-price">от 620 ₽/л</span></div><div class="variant"><span>Премиум</span><span class="variant-price">от 1 150 ₽/л</span></div></div></div>
+              <div class="material"><span class="material-cat">Ламинат</span><h4>Комнаты, 42 м²</h4><span class="material-shop">Леруа Мерлен</span><div class="material-variants"><div class="variant"><span>Эконом</span><span class="variant-price">от 590 ₽/м²</span></div><div class="variant"><span>Стандарт</span><span class="variant-price">от 1 100 ₽/м²</span></div><div class="variant"><span>Премиум</span><span class="variant-price">от 2 300 ₽/м²</span></div></div></div>
+              <div class="material-reminder"><strong>Пора закупать:</strong> плитка для санузла — до 15 числа.</div>
+            </div>
+          </div>
+
+          <div class="cabinet-panel" data-panel="team" role="tabpanel">
+            <div class="team-cab">
+              <div class="brigade"><div class="brigade-avatar"><img src="https://i.ibb.co/XxnFkgSy/image.jpg" alt="Алексей" referrerpolicy="no-referrer" loading="lazy"></div><h4>Алексей</h4><div class="brigade-role">Руководитель проекта · 10 лет</div><div class="brigade-rating">★ 4,9</div></div>
+              <div class="brigade"><div class="brigade-avatar">М</div><h4>Михаил</h4><div class="brigade-role">Электрик · 6 группа допуска</div><div class="brigade-rating">★ 4,8</div></div>
+              <div class="brigade"><div class="brigade-avatar">О</div><h4>Ольга</h4><div class="brigade-role">Плиточник · 8 лет опыта</div><div class="brigade-rating">★ 4,9</div></div>
+            </div>
+          </div>
+
+          <div class="cabinet-panel" data-panel="docs" role="tabpanel">
+            <div class="docs">
+              <div class="doc"><div><h4>Договор № 045</h4><div class="doc-meta">от 10.03.2025</div></div><div class="doc-actions"><span class="doc-status signed">Подписан</span><a href="#" class="btn btn--ghost" onclick="event.preventDefault();">Скачать</a></div></div>
+              <div class="doc"><div><h4>Доп. соглашение № 1</h4><div class="doc-meta">от 25.03.2025 · изменение объёма</div></div><div class="doc-actions"><span class="doc-status signed">Подписан</span><a href="#" class="btn btn--ghost" onclick="event.preventDefault();">Скачать</a></div></div>
+              <div class="doc"><div><h4>Акт этапа 1 · Демонтаж</h4><div class="doc-meta">от 14.03.2025</div></div><div class="doc-actions"><span class="doc-status signed">Подписан</span><a href="#" class="btn btn--ghost" onclick="event.preventDefault();">Скачать</a></div></div>
+              <div class="doc"><div><h4>Акт скрытых работ · Коммуникации</h4><div class="doc-meta">от 19.03.2025 · с фотофиксацией</div></div><div class="doc-actions"><span class="doc-status signed">Подписан</span><a href="#" class="btn btn--ghost" onclick="event.preventDefault();">Скачать</a></div></div>
+              <div class="doc"><div><h4>Отчёт об исполнении проекта</h4><div class="doc-meta">от 04.04.2025</div></div><div class="doc-actions"><span class="doc-status pending">На согласовании</span><a href="#" class="btn btn--ghost" onclick="event.preventDefault();">Скачать</a></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="page active" id="page-home">
+    <span id="home"></span>
+    <section class="hero">
+      <div class="hero-vein" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="hero-cat">Ремонт и отделка квартир и домов под ключ — Москва и МО</span>
+            <h1>Кварцит.<br><span class="accent">Твёрже гранита</span></h1>
+            <p class="hero-sub">Ремонт квартир, домов и коттеджей под ключ по прозрачному плану: замер, смета в Excel за 24 часа, этапы, ежедневный фотоотчёт, личный кабинет.</p>
+            <div class="hero-actions">
+              <a href="#customers" class="btn" data-scroll-cta>Рассчитать ремонт за 24 часа</a>
+            </div>
+            <p class="hero-note">Ответим в течение 24 часов. Без навязчивых звонков.</p>
+          </div>
+          <div class="hero-media">
+            <div class="hero-media-inner">
+              <img src="https://i.ibb.co/BFSLwrp/image.jpg" alt="Семья в отремонтированной квартире после ремонта под ключ" class="hero-img" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('no-img')">
+              <div class="hero-media-fallback">Фото: семья в отремонтированной квартире</div>
+              <div class="hero-badge">Сдаём объект · дом под ключ · май</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="entries">
+      <div class="container">
+        <div class="section-head reveal" style="max-width:760px;margin-bottom:0;">
+          <div class="eyebrow">Навигация</div>
+          <h2>Выберите свой вход</h2>
+          <p>Четыре раздела — под разные задачи. Внутри каждого — своя структура и свои инструменты.</p>
+          <div class="rule"></div>
+        </div>
+        <div class="entries-grid">
+          <a href="#customers" class="entry reveal" data-nav="customers">
+            <div class="entry-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M3 11l9-8 9 8"/><path d="M5 9v12h14V9"/><rect x="10" y="13" width="4" height="5"/></svg></div>
+            <h3>Заказчикам</h3>
+            <p>Ремонт под ключ, прозрачная смета, личный кабинет. Смета в Excel за 24 часа, этапы, ежедневные фотоотчёты.</p>
+            <span class="entry-cta">Войти →</span>
+          </a>
+          <a href="#contractors" class="entry reveal" data-nav="contractors">
+            <div class="entry-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M4 15a8 8 0 0 1 16 0v3H4v-3z"/><path d="M12 5v10"/><path d="M8 9h8"/></svg></div>
+            <h3>Исполнителям</h3>
+            <p>Работа на проект, этап или разовая — выбираете вы. Оплата по этапам, рейтинг, форматы сотрудничества.</p>
+            <span class="entry-cta">Войти →</span>
+          </a>
+          <a href="#partners" class="entry reveal" data-nav="partners">
+            <div class="entry-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><circle cx="8" cy="12" r="4"/><circle cx="16" cy="12" r="4"/></svg></div>
+            <h3>Партнёрам</h3>
+            <p>Обмен заказами, презентация работ, автоприглашения. АвтоКП для владельцев объектов и скоринг для исполнителей.</p>
+            <span class="entry-cta">Войти →</span>
+          </a>
+          <a href="#cabinet" class="entry reveal" data-nav="cabinet">
+            <div class="entry-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
+            <h3>Личный кабинет <span class="entry-demo">демо</span></h3>
+            <p>Смета, график, фотоотчёты, документы — в одном окне. Вы видите то же, что и руководитель проекта.</p>
+            <span class="entry-cta">Открыть демо →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-brand-block">
+      <a href="#home" class="logo" data-nav="home"><span class="logo-k">К</span>ВАРЦИТ</a>
+      <div class="footer-contacts">
+        <a href="tel:+74950000000">+7 (495) 000-00-00</a>
+        <a href="mailto:hello@kvarcit.ru">hello@kvarcit.ru</a>
+        <span style="color:rgba(255,255,255,.55);">Москва и Московская область</span>
+      </div>
+    </div>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Заказчикам</h4>
+        <ul>
+          <li><a href="#customers" data-nav="customers">Конструктор ремонта</a></li>
+          <li><a href="#customers" data-nav="customers">Технологии ремонта</a></li>
+          <li><a href="#customers" data-nav="customers">Прозрачная смета</a></li>
+          <li><a href="#customers" data-nav="customers">Истории объектов</a></li>
+          <li><a href="#customers" data-nav="customers">Тарифы</a></li>
+          <li><a href="#planner">Планировка</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Исполнителям</h4>
+        <ul>
+          <li><a href="#contractors" data-nav="contractors">Кварцит Бригада</a></li>
+          <li><a href="#contractors" data-nav="contractors">Форматы работы</a></li>
+          <li><a href="#contractors" data-nav="contractors">Профили мастеров</a></li>
+          <li><a href="#contractors" data-nav="contractors">Войти в базу</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Партнёрам</h4>
+        <ul>
+          <li><a href="#partners" data-nav="partners">Владельцам объектов</a></li>
+          <li><a href="#partners" data-nav="partners">Исполнителям</a></li>
+          <li><a href="#partners" data-nav="partners">Презентация работ</a></li>
+          <li><a href="#partners" data-nav="partners">Разместить заказ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Личный кабинет</h4>
+        <ul>
+          <li><a href="#cabinet" data-nav="cabinet">Объекты</a></li>
+          <li><a href="#cabinet" data-nav="cabinet">Ход проекта</a></li>
+          <li><a href="#cabinet" data-nav="cabinet">Смета</a></li>
+          <li><a href="#cabinet" data-nav="cabinet">Документы</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Кварцит. Все права защищены.</span>
+      <span>Информация на сайте не является публичной офертой. Цены ориентировочные.</span>
+    </div>
+  </div>
+</footer>
+
+<nav class="mobile-tabbar" aria-label="Мобильная навигация">
+  <div class="mobile-tabbar-inner">
+    <a href="#customers" class="mobile-tab" data-nav="customers" aria-label="Заказчикам">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 11l9-8 9 8"/><path d="M5 9v12h14V9"/><rect x="10" y="13" width="4" height="5"/></svg>
+      <span>Заказчикам</span>
+    </a>
+    <a href="#contractors" class="mobile-tab" data-nav="contractors" aria-label="Исполнителям">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 15a8 8 0 0 1 16 0v3H4v-3z"/><path d="M12 5v10"/><path d="M8 9h8"/></svg>
+      <span>Исполнителям</span>
+    </a>
+    <a href="#partners" class="mobile-tab" data-nav="partners" aria-label="Партнёрам">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="8" cy="12" r="4"/><circle cx="16" cy="12" r="4"/></svg>
+      <span>Партнёрам</span>
+    </a>
+    <a href="#cabinet" class="mobile-tab" data-nav="cabinet" aria-label="Кабинет">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+      <span>Кабинет</span>
+    </a>
+  </div>
+</nav>
+
+<div class="modal" id="modal-ai-1" role="dialog" aria-modal="true" aria-labelledby="modal-ai-1-title">
+  <div class="modal-overlay" data-close></div>
+  <div class="modal-dialog">
+    <button class="modal-close" data-close aria-label="Закрыть">×</button>
+    <div class="modal-content">
+      <div class="eyebrow">ИИ-инструмент</div>
+      <h3 id="modal-ai-1-title">Проект → Смета за 5 минут</h3>
+      <p>Загрузите проект в PDF или DWG — ИИ извлечёт объёмы, сопоставит с расценками и соберёт смету.</p>
+      <div class="modal-mockup">
+        <div class="mockup-upload">Перетащите файл проекта сюда или нажмите для выбора</div>
+        <div class="mockup-row"><span>Распознано комнат</span><strong>4</strong></div>
+        <div class="mockup-row"><span>Извлечено позиций</span><strong>32</strong></div>
+        <div class="mockup-row"><span>Итог по работам</span><strong>579 000 ₽</strong></div>
+        <div class="mockup-row"><span>Резерв 5%</span><strong>29 000 ₽</strong></div>
+        <div class="mockup-row"><span>Итого</span><strong>1 145 000 ₽</strong></div>
+      </div>
+      <p style="font-size:.85rem;color:#8b919b;margin:0;">Демонстрация. В рабочем режиме смета приходит в Excel.</p>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal-ai-2" role="dialog" aria-modal="true" aria-labelledby="modal-ai-2-title">
+  <div class="modal-overlay" data-close></div>
+  <div class="modal-dialog">
+    <button class="modal-close" data-close aria-label="Закрыть">×</button>
+    <div class="modal-content">
+      <div class="eyebrow">ИИ-инструмент</div>
+      <h3 id="modal-ai-2-title">Ремонт по фото и записям</h3>
+      <p>Загрузите фото помещения и голосовые или текстовые пожелания — ИИ соберёт рабочий проект с планировкой и перечнем работ.</p>
+      <div class="modal-mockup">
+        <div class="mockup-upload">Фото помещения + пожелания (текст или голос)</div>
+        <div class="mockup-row"><span>Комнат распознано</span><strong>3</strong></div>
+        <div class="mockup-row"><span>Базовых решений подобрано</span><strong>12</strong></div>
+        <div class="mockup-row"><span>Перечень работ</span><strong>24 позиции</strong></div>
+        <div class="mockup-row"><span>Ориентир бюджета</span><strong>от 480 000 ₽</strong></div>
+      </div>
+      <p style="font-size:.85rem;color:#8b919b;margin:0;">Демонстрация. В рабочем режиме проект можно передать в смету одним нажатием.</p>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal-ai-3" role="dialog" aria-modal="true" aria-labelledby="modal-ai-3-title">
+  <div class="modal-overlay" data-close></div>
+  <div class="modal-dialog">
+    <button class="modal-close" data-close aria-label="Закрыть">×</button>
+    <div class="modal-content">
+      <div class="eyebrow">ИИ-инструмент</div>
+      <h3 id="modal-ai-3-title">Рабочий и дизайн-проект</h3>
+      <p>Конструктор: комнаты, зоны, выбор решений из альбома. Готовый проект одним нажатием преобразуется в смету с помощью ИИ.</p>
+      <div class="modal-mockup">
+        <div class="mockup-row"><span>Комнат в проекте</span><strong>4</strong></div>
+        <div class="mockup-row"><span>Зон</span><strong>7</strong></div>
+        <div class="mockup-row"><span>Решений из альбома</span><strong>14</strong></div>
+        <div class="mockup-row"><span>Готов к смете</span><strong>Да</strong></div>
+      </div>
+      <p style="font-size:.85rem;color:#8b919b;margin:0;">Демонстрация. В рабочем режиме проект и смета связаны: изменение объёма меняет смету.</p>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal-plan-1" role="dialog" aria-modal="true" aria-labelledby="modal-plan-1-title">
+  <div class="modal-overlay" data-close></div>
+  <div class="modal-dialog">
+    <button class="modal-close" data-close aria-label="Закрыть">×</button>
+    <div class="modal-content">
+      <div class="eyebrow">Шаг 1 · План квартиры</div>
+      <h3 id="modal-plan-1-title">Обмеры и чертёж за 20 минут</h3>
+      <p>Сделайте обмеры рулеткой и нарисуйте план в бесплатном редакторе. Дальше — мебель и 3D.</p>
+      <ol class="modal-steps">
+        <li>Обмеры рулеткой: стены, проёмы, высота.</li>
+        <li>Рисуем стены, перегородки, окна, двери.</li>
+        <li>Расставляем мебель и сантехнику.</li>
+        <li>Смотрим в 3D и сохраняем план.</li>
+      </ol>
+      <div class="modal-thesis">У Remplanner есть автоматическая смета по 289 позициям — считается по вашим чертежам.</div>
+      <a href="https://remplanner.ru" class="btn--out" target="_blank" rel="noopener">Открыть Remplanner →</a>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal-plan-2" role="dialog" aria-modal="true" aria-labelledby="modal-plan-2-title">
+  <div class="modal-overlay" data-close></div>
+  <div class="modal-dialog">
+    <button class="modal-close" data-close aria-label="Закрыть">×</button>
+    <div class="modal-content">
+      <div class="eyebrow">Шаг 2 · Стиль</div>
+      <h3 id="modal-plan-2-title">Пробы по фото</h3>
+      <p>Сфотографируйте комнату (или пустое помещение после демонтажа) → загрузите в генератор → получите 3–4 варианта стиля за минуту.</p>
+      <div class="modal-links">
+        <a href="https://neyroset.ru" class="btn--out" target="_blank" rel="noopener">Нейросет →</a>
+        <a href="https://roomgpt.io" class="btn--out" target="_blank" rel="noopener">RoomGPT →</a>
+        <a href="https://aigeneration.sber.ru/shedevrum/" class="btn--out" target="_blank" rel="noopener">Шедеврум →</a>
+      </div>
+      <p class="modal-tip">Совет: генерируйте одну и ту же комнату в 3 стилях — сразу видно, что ваше.</p>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal-plan-3" role="dialog" aria-modal="true" aria-labelledby="modal-plan-3-title">
+  <div class="modal-overlay" data-close></div>
+  <div class="modal-dialog">
+    <button class="modal-close" data-close aria-label="Закрыть">×</button>
+    <div class="modal-content">
+      <div class="eyebrow">Шаг 3 · 3D</div>
+      <h3 id="modal-plan-3-title">Расстановка и мебель в 3D</h3>
+      <p>Перенесите план из Remplanner в Homestyler (или нарисуйте заново — 15 минут), расставьте мебель из каталога моделей реальных брендов, включите рендер.</p>
+      <div class="modal-thesis">Бесплатные рендеры без лимита, русский интерфейс.</div>
+      <a href="https://www.homestyler.com" class="btn--out" target="_blank" rel="noopener">Открыть Homestyler →</a>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal-plan-4" role="dialog" aria-modal="true" aria-labelledby="modal-plan-4-title">
+  <div class="modal-overlay" data-close></div>
+  <div class="modal-dialog">
+    <button class="modal-close" data-close aria-label="Закрыть">×</button>
+    <div class="modal-content">
+      <div class="eyebrow">Шаг 4 · Материалы</div>
+      <h3 id="modal-plan-4-title">Материалы по реальным ценам</h3>
+      <p>Выбирайте плитку, ламинат, краску в каталогах магазинов и фиксируйте артикулы — из этого соберётся ваша корзина.</p>
+      <div class="modal-thesis">Мы не зарабатываем на материалах — чеки прикладываются к каждому этапу.</div>
+      <div class="modal-links">
+        <a href="https://lemana.pro" class="btn--out" target="_blank" rel="noopener">Лемана ПРО →</a>
+        <a href="https://petrovich.ru" class="btn--out" target="_blank" rel="noopener">Петрович →</a>
+        <a href="https://vseinstrumenti.ru" class="btn--out" target="_blank" rel="noopener">ВсеИнструменты →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal-master-1" role="dialog" aria-modal="true" aria-labelledby="modal-master-1-title">
+  <div class="modal-overlay" data-close></div>
+  <div class="modal-dialog">
+    <button class="modal-close" data-close aria-label="Закрыть">×</button>
+    <div class="modal-content">
+      <div class="eyebrow">Профиль мастера</div>
+      <h3 id="modal-master-1-title">Михаил Иванов</h3>
+      <p>Электрик · 6 группа допуска · Москва и МО</p>
+      <div class="modal-mockup">
+        <div class="mockup-row"><span>Рейтинг</span><strong>★ 4.9</strong></div>
+        <div class="mockup-row"><span>Закрыто этапов</span><strong>37</strong></div>
+        <div class="mockup-row"><span>Опыт</span><strong>6 лет</strong></div>
+        <div class="mockup-row"><span>Форматы</span><strong>На этап, разовая задача</strong></div>
+      </div>
+      <h4 style="font-size:1rem;font-weight:700;color:var(--graphite);margin:20px 0 10px;">Специализация</h4>
+      <div class="chips"><span class="chip active">Разводка</span><span class="chip active">Щиты</span><span class="chip active">Слаботочка</span></div>
+      <h4 style="font-size:1rem;font-weight:700;color:var(--graphite);margin:20px 0 10px;">Отзывы</h4>
+      <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:24px;">
+        <div style="background:rgba(43,46,53,.03);padding:14px 16px;border-radius:var(--radius);font-size:.9rem;"><div style="font-weight:700;color:var(--graphite);margin-bottom:4px;">Анна, ЖК «Северный»</div>«Разводка сделана аккуратно, все фото до закрытия. Спасибо.»</div>
+        <div style="background:rgba(43,46,53,.03);padding:14px 16px;border-radius:var(--radius);font-size:.9rem;"><div style="font-weight:700;color:var(--graphite);margin-bottom:4px;">Сергей, КП «Лесная поляна»</div>«Щит собран по схеме, всё подписано. Работает без замечаний.»</div>
+      </div>
+      <button class="btn" data-close type="button">Пригласить на объект</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal-master-2" role="dialog" aria-modal="true" aria-labelledby="modal-master-2-title">
+  <div class="modal-overlay" data-close></div>
+  <div class="modal-dialog">
+    <button class="modal-close" data-close aria-label="Закрыть">×</button>
+    <div class="modal-content">
+      <div class="eyebrow">Профиль мастера</div>
+      <h3 id="modal-master-2-title">Ольга Петрова</h3>
+      <p>Плиточник · 8 лет опыта · Москва и МО</p>
+      <div class="modal-mockup">
+        <div class="mockup-row"><span>Рейтинг</span><strong>★ 4.9</strong></div>
+        <div class="mockup-row"><span>Закрыто этапов</span><strong>28</strong></div>
+        <div class="mockup-row"><span>Опыт</span><strong>8 лет</strong></div>
+        <div class="mockup-row"><span>Форматы</span><strong>На этап, на проект</strong></div>
+      </div>
+      <h4 style="font-size:1rem;font-weight:700;color:var(--graphite);margin:20px 0 10px;">Специализация</h4>
+      <div class="chips"><span class="chip active">Крупный формат</span><span class="chip active">Санузлы</span><span class="chip active">Гидроизоляция</span></div>
+      <h4 style="font-size:1rem;font-weight:700;color:var(--graphite);margin:20px 0 10px;">Отзывы</h4>
+      <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:24px;">
+        <div style="background:rgba(43,46,53,.03);padding:14px 16px;border-radius:var(--radius);font-size:.9rem;"><div style="font-weight:700;color:var(--graphite);margin-bottom:4px;">Ирина, ЖК «Премьер»</div>«Плитка уложена без пустот, швы ровные. Спасибо за аккуратность.»</div>
+        <div style="background:rgba(43,46,53,.03);padding:14px 16px;border-radius:var(--radius);font-size:.9rem;"><div style="font-weight:700;color:var(--graphite);margin-bottom:4px;">Дмитрий, коттедж</div>«Санузел сделала под ключ, всё по уровню. Рекомендую.»</div>
+      </div>
+      <button class="btn" data-close type="button">Пригласить на объект</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal-partner-1" role="dialog" aria-modal="true" aria-labelledby="modal-partner-1-title">
+  <div class="modal-overlay" data-close></div>
+  <div class="modal-dialog">
+    <button class="modal-close" data-close aria-label="Закрыть">×</button>
+    <div class="modal-content">
+      <div class="eyebrow">Партнёрам</div>
+      <h3 id="modal-partner-1-title">Разместить заказ</h3>
+      <p>Опишите объект — свяжемся в течение 24 часов, уточним детали и сообщим, берём ли в работу.</p>
+      <form class="form" id="partner-form-1" novalidate>
+        <div class="field"><label for="p1-name">Имя</label><input type="text" id="p1-name" name="name" placeholder="Как к вам обращаться" autocomplete="name"></div>
+        <div class="field"><label for="p1-phone">Телефон</label><input type="tel" id="p1-phone" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel"></div>
+        <div class="field field--full"><label for="p1-desc">Описание объекта</label><textarea id="p1-desc" name="desc" placeholder="Тип, площадь, адрес, сроки"></textarea></div>
+        <button type="submit" class="btn field--full">Отправить заказ</button>
+        <p class="form-status" id="partner-form-1-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal-partner-2" role="dialog" aria-modal="true" aria-labelledby="modal-partner-2-title">
+  <div class="modal-overlay" data-close></div>
+  <div class="modal-dialog">
+    <button class="modal-close" data-close aria-label="Закрыть">×</button>
+    <div class="modal-content">
+      <div class="eyebrow">Заказчикам</div>
+      <h3 id="modal-partner-2-title">Получить презентацию</h3>
+      <p>Оставьте контакты — пришлём короткую презентацию наших работ и КП в течение часа.</p>
+      <form class="form" id="partner-form-2" novalidate>
+        <div class="field"><label for="p2-name">Имя</label><input type="text" id="p2-name" name="name" placeholder="Как к вам обращаться" autocomplete="name"></div>
+        <div class="field"><label for="p2-phone">Телефон</label><input type="tel" id="p2-phone" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel"></div>
+        <div class="field field--full"><label for="p2-desc">Объект</label><textarea id="p2-desc" name="desc" placeholder="Тип, площадь, город"></textarea></div>
+        <button type="submit" class="btn field--full">Получить презентацию</button>
+        <p class="form-status" id="partner-form-2-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var ROUTES = ['home', 'customers', 'contractors', 'partners', 'cabinet'];
+  var currentRoute = 'home';
+
+  function setActiveNav(route) {
+    document.querySelectorAll('[data-nav]').forEach(function (el) {
+      el.classList.toggle('active', el.getAttribute('data-nav') === route);
+    });
+  }
+
+  function navigateTo(route, keepScroll) {
+    if (ROUTES.indexOf(route) === -1) route = 'home';
+    var target = document.getElementById('page-' + route);
+    if (!target) { target = document.getElementById('page-home'); route = 'home'; }
+    document.querySelectorAll('.page').forEach(function (p) { p.classList.remove('active'); });
+    target.classList.add('active');
+    setActiveNav(route);
+    currentRoute = route;
+    if (!keepScroll) {
+      try { window.scrollTo(0, 0); } catch (e) { document.documentElement.scrollTop = 0; }
+    }
+  }
+
+  function updateUrl(route) {
+    try {
+      if (window.history && history.pushState) history.pushState({ route: route }, '', '#' + route);
+    } catch (err) {}
+  }
+
+  function readHash() {
+    try { return (location.hash || '').replace('#', ''); } catch (e) { return ''; }
+  }
+
+  function handleRoute() {
+    var hash = readHash();
+    if (!hash) return;
+    if (ROUTES.indexOf(hash) !== -1) {
+      if (currentRoute !== hash) navigateTo(hash);
+      return;
+    }
+    var el = document.getElementById(hash);
+    if (el) {
+      var page = el.closest ? el.closest('.page') : null;
+      if (page) {
+        var route = page.id.replace('page-', '');
+        if (ROUTES.indexOf(route) !== -1) {
+          if (currentRoute !== route) navigateTo(route, true);
+          setTimeout(function () {
+            try { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+            catch (e) { el.scrollIntoView(); }
+          }, 60);
+        }
+      }
+    }
+  }
+
+  window.addEventListener('hashchange', handleRoute);
+  window.addEventListener('popstate', handleRoute);
+
+  var toggle = document.getElementById('nav-toggle');
+  var nav = document.getElementById('primary-nav');
+
+  function closeMobileMenu() {
+    if (nav && nav.classList.contains('open')) {
+      nav.classList.remove('open');
+      if (toggle) {
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Открыть меню');
+      }
+    }
+  }
+
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented) return;
+    var el = e.target;
+    while (el && el !== document) {
+      if (el.tagName === 'A' && el.getAttribute('href')) break;
+      el = el.parentNode;
+    }
+    if (!el || el === document) return;
+    var href = el.getAttribute('href') || '';
+    if (href === '#' || href.charAt(0) !== '#') return;
+    if (el.getAttribute('target') === '_blank') return;
+    if (el.hasAttribute('data-scroll-cta')) return;
+
+    var route = el.getAttribute('data-nav');
+    if (route && ROUTES.indexOf(route) !== -1) {
+      e.preventDefault();
+      e.stopPropagation();
+      if (currentRoute === route) {
+        try { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+        catch (err) { window.scrollTo(0, 0); }
+      } else {
+        navigateTo(route);
+      }
+      updateUrl(route);
+      closeMobileMenu();
+      return;
+    }
+
+    var hash = href.slice(1);
+    var anchor = document.getElementById(hash);
+    if (anchor) {
+      var page = anchor.closest ? anchor.closest('.page') : null;
+      var pageRoute = page ? page.id.replace('page-', '') : 'home';
+      if (ROUTES.indexOf(pageRoute) !== -1) {
+        e.preventDefault();
+        e.stopPropagation();
+        if (currentRoute !== pageRoute) navigateTo(pageRoute, true);
+        setTimeout(function () {
+          try { anchor.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+          catch (err) { anchor.scrollIntoView(); }
+        }, 40);
+        updateUrl(hash);
+        closeMobileMenu();
+      }
+    }
+  }, true);
+
+  if (toggle && nav) {
+    toggle.addEventListener('click', function () {
+      var isOpen = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      toggle.setAttribute('aria-label', isOpen ? 'Закрыть меню' : 'Открыть меню');
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && nav.classList.contains('open')) {
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.focus();
+      }
+    });
+  }
+
+  function scrollToCta() {
+    var form = document.getElementById('cta-form');
+    if (form) {
+      try { form.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+      catch (err) { form.scrollIntoView(); }
+    }
+  }
+
+  document.querySelectorAll('[data-scroll-cta]').forEach(function (el) {
+    el.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      if (currentRoute === 'customers') {
+        scrollToCta();
+      } else {
+        navigateTo('customers');
+        updateUrl('customers');
+        setTimeout(scrollToCta, 350);
+      }
+      closeMobileMenu();
+    });
+  });
+
+  var revealEls = document.querySelectorAll('.reveal');
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduceMotion || !('IntersectionObserver' in window)) {
+    revealEls.forEach(function (el) { el.classList.add('in-view'); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+    revealEls.forEach(function (el, i) {
+      el.style.transitionDelay = (i % 3) * 0.08 + 's';
+      io.observe(el);
+    });
+  }
+
+  document.querySelectorAll('.tech-head').forEach(function (head) {
+    head.addEventListener('click', function () {
+      var item = head.closest('.tech');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.tech.open').forEach(function (t) {
+        t.classList.remove('open');
+        var h = t.querySelector('.tech-head');
+        if (h) h.setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        head.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  var tabs = document.querySelectorAll('.cabinet-tab');
+  var panels = document.querySelectorAll('.cabinet-panel');
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      var t = tab.getAttribute('data-tab');
+      tabs.forEach(function (x) { x.setAttribute('aria-selected', 'false'); });
+      panels.forEach(function (p) { p.classList.remove('active'); });
+      tab.setAttribute('aria-selected', 'true');
+      var panel = document.querySelector('.cabinet-panel[data-panel="' + t + '"]');
+      if (panel) panel.classList.add('active');
+    });
+  });
+
+  function openModal(id) {
+    var modal = document.getElementById(id);
+    if (!modal) return;
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    var closeBtn = modal.querySelector('.modal-close');
+    if (closeBtn) closeBtn.focus();
+  }
+  function closeModal(modal) {
+    modal.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  document.querySelectorAll('[data-open-modal]').forEach(function (trigger) {
+    trigger.addEventListener('click', function () {
+      openModal(trigger.getAttribute('data-open-modal'));
+    });
+  });
+  document.querySelectorAll('.modal').forEach(function (modal) {
+    modal.querySelectorAll('[data-close]').forEach(function (el) {
+      el.addEventListener('click', function () { closeModal(modal); });
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      document.querySelectorAll('.modal.open').forEach(function (m) { closeModal(m); });
+    }
+  });
+
+  var bFormat = document.getElementById('b-format');
+  if (bFormat) {
+    bFormat.querySelectorAll('.chip').forEach(function (chip) {
+      chip.addEventListener('click', function () { chip.classList.toggle('active'); });
+    });
+  }
+
+  function digitsOnly(v) { return v.replace(/\D/g, ''); }
+  function validateForm(form, statusEl, fields) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      fields.forEach(function (f) { f.el.classList.remove('invalid'); });
+      var errors = [];
+      fields.forEach(function (f) {
+        var val = f.el.value.trim();
+        if (f.type === 'phone') {
+          if (digitsOnly(val).length < 10) { f.el.classList.add('invalid'); errors.push(f.error); }
+        } else if (f.type === 'number') {
+          var n = Number(val);
+          if (!val || isNaN(n) || n <= 0) { f.el.classList.add('invalid'); errors.push(f.error); }
+        } else {
+          if (!val) { f.el.classList.add('invalid'); errors.push(f.error); }
+        }
+      });
+      if (errors.length) {
+        statusEl.textContent = errors.join('. ') + '.';
+        statusEl.className = 'form-status error';
+        return;
+      }
+      statusEl.textContent = 'Спасибо! Заявка принята — свяжемся в течение 24 часов.';
+      statusEl.className = 'form-status success';
+      form.reset();
+      if (form.id === 'brigade-form') {
+        form.querySelectorAll('.chip.active').forEach(function (c) { c.classList.remove('active'); });
+      }
+    });
+    fields.forEach(function (f) {
+      f.el.addEventListener('input', function () { f.el.classList.remove('invalid'); });
+      f.el.addEventListener('change', function () { f.el.classList.remove('invalid'); });
+    });
+  }
+
+  var ctaForm = document.getElementById('cta-form');
+  var ctaStatus = document.getElementById('form-status');
+  if (ctaForm && ctaStatus) {
+    validateForm(ctaForm, ctaStatus, [
+      { el: document.getElementById('name'), type: 'text', error: 'Укажите имя' },
+      { el: document.getElementById('phone'), type: 'phone', error: 'Укажите телефон полностью' },
+      { el: document.getElementById('area'), type: 'number', error: 'Укажите метраж' }
+    ]);
+  }
+
+  var p1Form = document.getElementById('partner-form-1');
+  var p1Status = document.getElementById('partner-form-1-status');
+  if (p1Form && p1Status) {
+    validateForm(p1Form, p1Status, [
+      { el: document.getElementById('p1-name'), type: 'text', error: 'Укажите имя' },
+      { el: document.getElementById('p1-phone'), type: 'phone', error: 'Укажите телефон полностью' },
+      { el: document.getElementById('p1-desc'), type: 'text', error: 'Опишите объект' }
+    ]);
+  }
+
+  var p2Form = document.getElementById('partner-form-2');
+  var p2Status = document.getElementById('partner-form-2-status');
+  if (p2Form && p2Status) {
+    validateForm(p2Form, p2Status, [
+      { el: document.getElementById('p2-name'), type: 'text', error: 'Укажите имя' },
+      { el: document.getElementById('p2-phone'), type: 'phone', error: 'Укажите телефон полностью' },
+      { el: document.getElementById('p2-desc'), type: 'text', error: 'Укажите объект' }
+    ]);
+  }
+
+  var bForm = document.getElementById('brigade-form');
+  var bStatus = document.getElementById('brigade-form-status');
+  if (bForm && bStatus) {
+    validateForm(bForm, bStatus, [
+      { el: document.getElementById('b-name'), type: 'text', error: 'Укажите имя' },
+      { el: document.getElementById('b-phone'), type: 'phone', error: 'Укажите телефон полностью' },
+      { el: document.getElementById('b-spec'), type: 'text', error: 'Выберите специальность' },
+      { el: document.getElementById('b-city'), type: 'text', error: 'Укажите город' }
+    ]);
+  }
+
+  handleRoute();
+})();
+</script>
+
+<script>
+/* ===== Конструктор ремонта ===== */
+(function(){
+  'use strict';
+
+  var RATES = {
+    demont:450, helper:450, floor:650, plaster:700, painter:600,
+    electric:800, plumber:850, tiler:950, univer:650, foreman:900
+  };
+  var SPEC_NAMES = {
+    demont:'Демонтажник', helper:'Помощник', floor:'Мастер полов', plaster:'Штукатур',
+    painter:'Маляр', electric:'Электрик', plumber:'Сантехник', tiler:'Плиточник',
+    univer:'Универсал', foreman:'Прораб (надзор)'
+  };
+
+  var OPS = {
+    dem_pokrytie:{name:'Демонтаж покрытия', unit:'м²', hours:0.15, spec:'demont', vol:'floor'},
+    dem_styazhka:{name:'Демонтаж стяжки', unit:'м²', hours:0.5, spec:'demont', vol:'floor'},
+    dem_peregorodka:{name:'Демонтаж перегородки', unit:'м²', hours:3, spec:'demont', vol:'peregor'},
+    dem_musor:{name:'Вывоз мусора (контейнер 8 м³)', unit:'шт', fixed:25000, spec:null, vol:null},
+    sty_podgotovka:{name:'Подготовка основания', unit:'м²', hours:0.06, spec:'floor', vol:'floor'},
+    sty_lenta:{name:'Демпферная лента', unit:'м²', hours:0.03, spec:'floor', vol:'floor'},
+    sty_mayaki:{name:'Маяки', unit:'м²', hours:0.08, spec:'floor', vol:'floor'},
+    sty_zalivka:{name:'Заливка стяжки', unit:'м²', hours:0.25, spec:'floor', vol:'floor'},
+    sty_uhod:{name:'Уход за стяжкой', unit:'м²', hours:0.02, spec:'floor', vol:'floor'},
+    el_tochka:{name:'Электроточка (штроба, кабель, подрозетник)', unit:'шт', hours:1.5, spec:'electric', vol:'elPoints'},
+    el_shit:{name:'Сборка электрощита', unit:'шт', hours:12, spec:'electric', vol:'elShield'},
+    el_trassa:{name:'Кабельная трасса', unit:'м', hours:0.08, spec:'electric', vol:'elTrassa'},
+    pl_tochka:{name:'Сантехническая точка', unit:'шт', hours:2, spec:'plumber', vol:'plPoints'},
+    pl_kollektor:{name:'Коллектор', unit:'шт', hours:6, spec:'plumber', vol:'plKollektor'},
+    pl_opressovka:{name:'Опрессовка', unit:'шт', hours:2, spec:'plumber', vol:'plOpressovka'},
+    sh_mayaki:{name:'Маяки', unit:'м²', hours:0.12, spec:'plaster', vol:'walls'},
+    sh_nanesenie:{name:'Нанесение и затирка', unit:'м²', hours:0.5, spec:'plaster', vol:'walls'},
+    tl_gidro:{name:'Гидроизоляция', unit:'м²', hours:0.15, spec:'tiler', vol:'wet'},
+    tl_pol:{name:'Укладка плитки на пол', unit:'м²', hours:0.9, spec:'tiler', vol:'floor'},
+    tl_steny:{name:'Укладка плитки на стены', unit:'м²', hours:1.1, spec:'tiler', vol:'walls'},
+    tl_zatirka:{name:'Затирка', unit:'м²', hours:0.15, spec:'tiler', vol:'tileArea'},
+    p_shpak:{name:'Шпаклёвка, 2 слоя', unit:'м²', hours:0.45, spec:'painter', vol:'walls'},
+    p_shlif:{name:'Шлифовка', unit:'м²', hours:0.2, spec:'painter', vol:'walls'},
+    p_kraska:{name:'Покраска, 2 слоя', unit:'м²', hours:0.3, spec:'painter', vol:'walls'},
+    fn_laminat:{name:'Укладка ламината', unit:'м²', hours:0.35, spec:'floor', vol:'floor'},
+    fn_dver:{name:'Установка двери', unit:'шт', hours:2.5, spec:'univer', vol:'doors'},
+    fn_plintus:{name:'Плинтус', unit:'м.п.', hours:0.08, spec:'univer', vol:'plintus'},
+    aux_grunt_walls:{name:'Грунтовка стен', unit:'м²', hours:0.05, spec:'univer', vol:'walls', aux:true},
+    aux_grunt_floor:{name:'Грунтовка пола', unit:'м²', hours:0.05, spec:'univer', vol:'floor', aux:true}
+  };
+
+  var WORKS = {
+    demontage:{name:'Демонтаж', ops:['dem_pokrytie','dem_styazhka','dem_peregorodka','dem_musor'], comp:[]},
+    styazhka:{name:'Стяжка и полы', ops:['sty_podgotovka','sty_lenta','sty_mayaki','sty_zalivka','sty_uhod'], comp:['dem_pokrytie','aux_grunt_floor']},
+    electric:{name:'Электрика', ops:['el_tochka','el_shit','el_trassa'], comp:[]},
+    plumbing:{name:'Сантехника', ops:['pl_tochka','pl_kollektor','pl_opressovka'], comp:[]},
+    plaster:{name:'Штукатурка и шпаклёвка', ops:['sh_mayaki','sh_nanesenie'], comp:['aux_grunt_walls']},
+    tile:{name:'Плиточные работы', ops:['tl_gidro','tl_pol','tl_steny','tl_zatirka'], comp:['aux_grunt_walls']},
+    paint:{name:'Малярные работы', ops:['p_shpak','p_shlif','p_kraska'], comp:['aux_grunt_walls']},
+    finish:{name:'Чистовая отделка', ops:['fn_laminat','fn_dver','fn_plintus'], comp:[]}
+  };
+  var WORK_ORDER = ['demontage','styazhka','electric','plumbing','plaster','tile','paint','finish'];
+
+  var MATERIALS = [
+    {id:'styazhka', name:'Смесь для стяжки, 40 кг', unit:'мешок', workId:'styazhka', vol:'floor', coef:2.3, prices:{econ:320,std:480,elite:700}},
+    {id:'shtukat', name:'Гипсовая штукатурка, 30 кг', unit:'мешок', workId:'plaster', vol:'walls', coef:0.6, prices:{econ:380,std:550,elite:800}},
+    {id:'grunt', name:'Грунтовка, л', unit:'л', workId:'_grunt', vol:'_grunt', coef:0.15, prices:{econ:90,std:160,elite:320}},
+    {id:'klei', name:'Плиточный клей, 25 кг', unit:'мешок', workId:'tile', vol:'tileArea', coef:0.16, prices:{econ:450,std:700,elite:1200}},
+    {id:'zatirka', name:'Затирка, кг', unit:'кг', workId:'tile', vol:'tileArea', coef:0.4, prices:{econ:200,std:450,elite:900}},
+    {id:'gidro', name:'Гидроизоляция, кг', unit:'кг', workId:'tile', vol:'wet', coef:1.4, prices:{econ:250,std:450,elite:800}},
+    {id:'kraska', name:'Краска интерьерная, л', unit:'л', workId:'paint', vol:'walls', coef:0.3, prices:{econ:350,std:700,elite:1400}},
+    {id:'laminat', name:'Ламинат, м²', unit:'м²', workId:'finish', vol:'floor', coef:1.07, prices:{econ:590,std:1100,elite:2300}},
+    {id:'podlozhka', name:'Подложка, м²', unit:'м²', workId:'finish', vol:'floor', coef:1, prices:{econ:60,std:120,elite:250}},
+    {id:'kabel', name:'Кабель ВВГнг-LS 3×2,5, м', unit:'м', workId:'electric', vol:'elPoints', coef:13.8, prices:{econ:95,std:140,elite:220}},
+    {id:'kompl_el', name:'Комплект эл. точки (подрозетник, гофра, крепёж)', unit:'компл.', workId:'electric', vol:'elPoints', coef:1, prices:{econ:350,std:600,elite:950}},
+    {id:'kompl_san', name:'Сантехкомплект точки (труба, фитинги)', unit:'компл.', workId:'plumbing', vol:'plPoints', coef:1, prices:{econ:2500,std:4500,elite:8000}}
+  ];
+
+  var state = {
+    scope:'full',
+    selectedWorks:WORK_ORDER.slice(),
+    singleWork:'demontage',
+    dims:{floor:62, walls:150, elPoints:85, plPoints:18, wet:9, tileArea:11, doors:3, plintus:56, peregor:9, elShield:1, elTrassa:50, plKollektor:1, plOpressovka:1},
+    auxDone:{},
+    segment:'econ',
+    worksTotal:0,
+    worksHours:0,
+    materialsTotal:0
+  };
+
+  var $ = function(id){return document.getElementById(id);};
+  var fmt = function(n){return Math.round(n).toLocaleString('ru-RU');};
+  var fmtDec = function(n, d){ return Number(n).toLocaleString('ru-RU', {minimumFractionDigits:d||0, maximumFractionDigits:d||0}); };
+
+  var singleWorkEl = $('single-work');
+  if (singleWorkEl){
+    WORK_ORDER.forEach(function(id){
+      var opt = document.createElement('option');
+      opt.value = id; opt.textContent = WORKS[id].name;
+      singleWorkEl.appendChild(opt);
+    });
+  }
+
+  var workChecksEl = $('work-checks');
+  if (workChecksEl){
+    WORK_ORDER.forEach(function(id){
+      var lbl = document.createElement('label');
+      lbl.className = 'check' + (state.selectedWorks.indexOf(id) !== -1 ? ' checked' : '');
+      lbl.innerHTML = '<input type="checkbox" value="' + id + '"' + (state.selectedWorks.indexOf(id) !== -1 ? ' checked' : '') + '> ' + WORKS[id].name;
+      lbl.querySelector('input').addEventListener('change', function(){
+        var v = this.value;
+        var i = state.selectedWorks.indexOf(v);
+        if (this.checked && i === -1) state.selectedWorks.push(v);
+        if (!this.checked && i !== -1) state.selectedWorks.splice(i, 1);
+        lbl.classList.toggle('checked', this.checked);
+        updateCalcHint();
+      });
+      workChecksEl.appendChild(lbl);
+    });
+  }
+
+  document.querySelectorAll('#scope-radios .radio').forEach(function(rad){
+    rad.addEventListener('click', function(){
+      document.querySelectorAll('#scope-radios .radio').forEach(function(r){r.classList.remove('checked');});
+      rad.classList.add('checked');
+      var v = rad.querySelector('input').value;
+      state.scope = v;
+      if (singleWorkEl) singleWorkEl.style.display = v === 'single' ? 'block' : 'none';
+      if (workChecksEl) workChecksEl.style.display = v === 'set' ? 'flex' : 'none';
+      if (v === 'full') state.selectedWorks = WORK_ORDER.slice();
+      if (v === 'single') state.selectedWorks = [state.singleWork];
+      if (v === 'set' && state.selectedWorks.length === 0) state.selectedWorks = ['demontage'];
+      if (workChecksEl) workChecksEl.querySelectorAll('input[type=checkbox]').forEach(function(cb){
+        cb.checked = state.selectedWorks.indexOf(cb.value) !== -1;
+        cb.parentElement.classList.toggle('checked', cb.checked);
+      });
+      updateCalcHint();
+    });
+  });
+  if (singleWorkEl) singleWorkEl.addEventListener('change', function(){
+    state.singleWork = this.value;
+    state.selectedWorks = [this.value];
+    updateCalcHint();
+  });
+
+  var toggleAdv = $('toggle-adv');
+  if (toggleAdv) toggleAdv.addEventListener('click', function(){
+    var el = $('adv-dims');
+    var open = el.style.display === 'block';
+    el.style.display = open ? 'none' : 'block';
+    this.textContent = open ? 'Дополнительные параметры ▾' : 'Дополнительные параметры ▴';
+  });
+
+  var dimMap = {
+    'f-floor':'floor', 'f-walls':'walls', 'f-el':'elPoints', 'f-pl':'plPoints',
+    'f-wet':'wet', 'f-tile':'tileArea', 'f-doors':'doors', 'f-plintus':'plintus',
+    'f-peregor':'peregor', 'f-shield':'elShield', 'f-trassa':'elTrassa',
+    'f-kollektor':'plKollektor', 'f-opressovka':'plOpressovka'
+  };
+  Object.keys(dimMap).forEach(function(elId){
+    var el = $(elId);
+    if (!el) return;
+    el.addEventListener('input', function(){
+      var v = Number(this.value);
+      state.dims[dimMap[elId]] = isNaN(v) ? 0 : v;
+      updateCalcHint();
+    });
+  });
+
+  function updateCalcHint(){
+    var f = state.dims.floor, w = state.dims.walls;
+    var ok = f > 0 && w > 0 && state.selectedWorks.length > 0;
+    var cb = $('calc-btn'); if (cb) cb.disabled = !ok;
+    var h = $('calc-hint');
+    if (h) h.textContent = ok ? ('Выбрано видов работ: ' + state.selectedWorks.length) : 'Площади должны быть больше 0, выберите хотя бы один вид работ';
+  }
+
+  function getVol(key){
+    if (key === 'floor') return state.dims.floor;
+    if (key === 'walls') return state.dims.walls;
+    if (key === 'wet') return state.dims.wet;
+    if (key === 'tileArea') return state.dims.tileArea;
+    if (key === 'elPoints') return state.dims.elPoints;
+    if (key === 'plPoints') return state.dims.plPoints;
+    if (key === 'doors') return state.dims.doors;
+    if (key === 'plintus') return state.dims.plintus;
+    if (key === 'peregor') return state.dims.peregor;
+    if (key === 'elShield') return state.dims.elShield;
+    if (key === 'elTrassa') return state.dims.elTrassa;
+    if (key === 'plKollektor') return state.dims.plKollektor;
+    if (key === 'plOpressovka') return state.dims.plOpressovka;
+    if (key === '_grunt'){
+      var hasWalls = state.selectedWorks.some(function(w){return w==='plaster'||w==='tile'||w==='paint';});
+      return hasWalls ? state.dims.walls : state.dims.floor;
+    }
+    return 0;
+  }
+
+  function collectOps(){
+    var mainOps = [], auxOps = [], seen = {};
+    state.selectedWorks.forEach(function(wid){
+      WORKS[wid].ops.forEach(function(opId){
+        if (!seen[opId]){ seen[opId]=1; mainOps.push({opId:opId}); }
+      });
+    });
+    state.selectedWorks.forEach(function(wid){
+      WORKS[wid].comp.forEach(function(opId){
+        if (!seen[opId]){ seen[opId]=1; auxOps.push({opId:opId}); }
+      });
+    });
+    return {mainOps:mainOps, auxOps:auxOps};
+  }
+
+  function renderWorks(){
+    var f = state.dims.floor;
+    if (!f || f <= 0){ alert('Площадь пола должна быть больше 0'); return; }
+    var collected = collectOps();
+    var tbody = $('works-tbody');
+    if (!tbody) return;
+    tbody.innerHTML = '';
+    var sumMain = 0, sumAux = 0, totalHoursMain = 0, totalHoursAux = 0, specsSet = {};
+
+    var gr = document.createElement('tr');
+    gr.className = 'group-row';
+    gr.innerHTML = '<td colspan="5">Основные работы</td>';
+    tbody.appendChild(gr);
+
+    collected.mainOps.forEach(function(item){
+      var op = OPS[item.opId];
+      var vol = op.vol ? getVol(op.vol) : 0;
+      var hours = op.fixed ? 0 : (op.hours * vol);
+      var rate = op.spec ? RATES[op.spec] : 0;
+      var cost = op.fixed ? op.fixed : (hours * rate);
+      sumMain += cost;
+      totalHoursMain += hours;
+      if (op.spec) specsSet[op.spec] = (specsSet[op.spec]||0) + (op.fixed ? 1 : hours);
+
+      var tr = document.createElement('tr');
+      tr.innerHTML =
+        '<td>' + op.name + '</td>' +
+        '<td>' + (op.fixed ? '1 шт' : fmtDec(vol, 1) + ' ' + op.unit) + '</td>' +
+        '<td>' + (op.fixed ? '—' : fmtDec(hours, 1)) + '</td>' +
+        '<td>' + (op.spec ? SPEC_NAMES[op.spec] : '—') + '</td>' +
+        '<td>' + fmt(cost) + '</td>';
+      tbody.appendChild(tr);
+    });
+
+    if (collected.auxOps.length > 0){
+      var gr2 = document.createElement('tr');
+      gr2.className = 'group-row';
+      gr2.innerHTML = '<td colspan="5">Обязательный комплекс к выбранному виду <span class="aux-badge">входит по технологии</span></td>';
+      tbody.appendChild(gr2);
+
+      collected.auxOps.forEach(function(item){
+        var op = OPS[item.opId];
+        var vol = op.vol ? getVol(op.vol) : 0;
+        var hours = op.hours * vol;
+        var rate = op.spec ? RATES[op.spec] : 0;
+        var cost = hours * rate;
+        var isDone = !!state.auxDone[item.opId];
+
+        if (!isDone){
+          sumAux += cost;
+          totalHoursAux += hours;
+          if (op.spec) specsSet[op.spec] = (specsSet[op.spec]||0) + hours;
+        }
+
+        var tr = document.createElement('tr');
+        tr.className = 'aux-row' + (isDone ? ' done' : '');
+        tr.innerHTML =
+          '<td>' + op.name +
+            '<br><label class="aux-check"><input type="checkbox" data-aux="' + item.opId + '"' + (isDone ? ' checked' : '') + '> у меня уже сделано</label>' +
+          '</td>' +
+          '<td>' + fmtDec(vol, 1) + ' ' + op.unit + '</td>' +
+          '<td>' + fmtDec(hours, 1) + '</td>' +
+          '<td>' + (op.spec ? SPEC_NAMES[op.spec] : '—') + '</td>' +
+          '<td>' + fmt(cost) + '</td>';
+        tr.querySelector('input[type=checkbox]').addEventListener('change', function(){
+          state.auxDone[item.opId] = this.checked;
+          renderWorks();
+        });
+        tbody.appendChild(tr);
+      });
+    }
+
+    var subtotal = sumMain + sumAux;
+    var foremanCost = subtotal * 0.05;
+    var totalHours = totalHoursMain + totalHoursAux;
+    var totalWithForeman = subtotal + foremanCost;
+
+    var foremanHours = foremanCost / RATES.foreman;
+    specsSet.foreman = (specsSet.foreman||0) + foremanHours;
+
+    var trSub = document.createElement('tr');
+    trSub.className = 'subtotal-row';
+    trSub.innerHTML = '<td colspan="4">Итого по работам</td><td>' + fmt(subtotal) + '</td>';
+    tbody.appendChild(trSub);
+
+    var trFore = document.createElement('tr');
+    trFore.innerHTML = '<td colspan="4">Контроль руководителя проекта (5%)</td><td>' + fmt(foremanCost) + '</td>';
+    tbody.appendChild(trFore);
+
+    var trGrand = document.createElement('tr');
+    trGrand.className = 'grand-row';
+    trGrand.innerHTML = '<td colspan="4">Итого с надзором</td><td>' + fmt(totalWithForeman) + '</td>';
+    tbody.appendChild(trGrand);
+
+    var masters = 2;
+    var days = Math.ceil(totalHours / (masters * 8));
+    var activeSpecs = Object.keys(specsSet).filter(function(k){ return specsSet[k] > 0.5; });
+
+    var summaryEl = $('works-summary');
+    if (summaryEl) summaryEl.innerHTML =
+      '<span><strong>Срок:</strong> ≈ ' + days + ' дн. при ' + masters + ' мастерах (нормочасы: ' + fmtDec(totalHours, 0) + ')</span>' +
+      '<span><strong>Специалистов:</strong> ' + activeSpecs.length + ' (' + activeSpecs.map(function(k){return SPEC_NAMES[k];}).join(', ') + ')</span>';
+
+    state.worksTotal = totalWithForeman;
+    state.worksHours = totalHours;
+
+    var wr = $('works-result'); if (wr) wr.classList.add('show');
+    var tm = $('to-materials-btn'); if (tm) tm.disabled = false;
+  }
+
+  var calcBtn = $('calc-btn');
+  if (calcBtn) calcBtn.addEventListener('click', renderWorks);
+
+  function renderMaterials(){
+    var tbody = $('materials-tbody');
+    if (!tbody) return;
+    tbody.innerHTML = '';
+    var total = 0;
+
+    MATERIALS.forEach(function(m){
+      var applies = false;
+      if (m.workId === '_grunt'){
+        applies = state.selectedWorks.some(function(w){return w==='plaster'||w==='tile'||w==='paint'||w==='styazhka';});
+      } else {
+        applies = state.selectedWorks.indexOf(m.workId) !== -1;
+      }
+      if (!applies) return;
+
+      var vol = getVol(m.vol);
+      if (!vol || vol <= 0) return;
+      var qty = vol * m.coef;
+      var price = m.prices[state.segment];
+      var sum = qty * price;
+      total += sum;
+
+      var tr = document.createElement('tr');
+      tr.innerHTML =
+        '<td>' + m.name + '</td>' +
+        '<td>' + fmtDec(vol, 1) + ' м²</td>' +
+        '<td>' + fmtDec(m.coef, 2) + ' ' + m.unit + '/м²</td>' +
+        '<td>' + fmtDec(qty, 1) + ' ' + m.unit + '</td>' +
+        '<td>' + fmt(price) + '</td>' +
+        '<td>' + fmt(sum) + '</td>';
+      tbody.appendChild(tr);
+    });
+
+    state.materialsTotal = total;
+
+    var ms = $('materials-summary');
+    var segName = state.segment === 'econ' ? 'Эконом' : state.segment === 'std' ? 'Стандарт' : 'Элит';
+    if (ms) ms.innerHTML =
+      '<span><strong>Итого по материалам (' + segName + '):</strong> ' + fmt(total) + ' ₽</span>';
+
+    var grand = state.worksTotal + state.materialsTotal;
+    var ta = $('total-amount'); if (ta) ta.textContent = fmt(grand) + ' ₽';
+    var cc = $('constructor-cta'); if (cc) cc.classList.add('show');
+
+    var worksList = state.selectedWorks.map(function(w){return WORKS[w].name;}).join(', ');
+    var commentEl = $('c-comment');
+    if (commentEl) commentEl.value =
+      'Объём: ' + (state.scope==='full'?'весь объект под ключ':state.scope==='single'?'отдельный вид: '+WORKS[state.selectedWorks[0]].name:'набор: '+worksList) + '\n' +
+      'Площадь пола: ' + state.dims.floor + ' м², стен: ' + state.dims.walls + ' м²\n' +
+      'Работы: ' + fmt(state.worksTotal) + ' ₽ (с надзором 5%)\n' +
+      'Материалы (' + segName + '): ' + fmt(state.materialsTotal) + ' ₽\n' +
+      'Ориентир: ' + fmt(grand) + ' ₽\n' +
+      'Срок: ≈ ' + Math.ceil(state.worksHours / 16) + ' дней при 2 мастерах';
+  }
+
+  var toMat = $('to-materials-btn');
+  if (toMat) toMat.addEventListener('click', function(){
+    var mc = $('materials-calc');
+    if (mc) mc.classList.add('show');
+    renderMaterials();
+    if (mc) {
+      try { mc.scrollIntoView({behavior:'smooth', block:'start'}); }
+      catch (e) { mc.scrollIntoView(); }
+    }
+  });
+
+  document.querySelectorAll('#segment-radios .segment-radio').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('#segment-radios .segment-radio').forEach(function(b){b.classList.remove('checked');});
+      btn.classList.add('checked');
+      state.segment = btn.getAttribute('data-seg');
+      renderMaterials();
+    });
+  });
+
+  var cForm = $('constructor-form');
+  if (cForm) cForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = $('c-name').value.trim();
+    var phone = $('c-phone').value.trim().replace(/\D/g,'');
+    var status = $('c-status');
+    var errs = [];
+    if (!name) errs.push('Укажите имя');
+    if (phone.length < 10) errs.push('Укажите телефон полностью');
+    if (errs.length){ status.textContent = errs.join('. ') + '.'; status.className = 'form-status error'; return; }
+    status.textContent = 'Спасибо! Заявка с расчётом отправлена — свяжемся в течение 24 часов.';
+    status.className = 'form-status success';
+    this.reset();
+  });
+
+  updateCalcHint();
+})();
+</script>
+
+</body>
+</html>
