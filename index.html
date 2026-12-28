@@ -19,6 +19,8 @@
   "slogan": "Точный расчёт. Прочный результат",
   "description": "Строительство домов, внутренняя и внешняя отделка, благоустройство участка.",
   "areaServed": "Москва и Московская область",
+  "telephone": "+7 901 900-80-10",
+  "email": "saakhayan@gmail.com",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Москва",
@@ -68,22 +70,32 @@ h2{font-size:26px;margin:0 0 6px}
 .rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* ---------- ГАЛЕРЕЯ РАБОТ (рамка + скругления + фокус) ---------- */
 .wf-btn{padding:8px 18px;border:1px solid #ccc;background:#fff;border-radius:20px;cursor:pointer;font-size:15px}
 .wf-btn.active{background:var(--ink);color:#fff;border-color:var(--ink)}
 .works-filter{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
-.works-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
-.wcard{position:relative;margin:0;border-radius:10px;overflow:hidden;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.12);background:#fff}
-.wcard img{width:100%;height:200px;object-fit:cover;display:block;transition:transform .3s}
-.wcard:hover img{transform:scale(1.05)}
-.wtag{position:absolute;top:10px;left:10px;padding:3px 10px;border-radius:12px;font-size:12px;color:#fff;background:#5c5c5c}
+.works-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.wcard{position:relative;margin:0;cursor:pointer;background:#fff;border-radius:16px;padding:10px;box-shadow:0 4px 16px rgba(0,0,0,.08);transition:box-shadow .25s ease,transform .25s ease;display:flex;flex-direction:column}
+.wcard:hover{box-shadow:0 12px 30px rgba(0,0,0,.14);transform:translateY(-2px)}
+.wcard:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wmedia{position:relative;width:100%;aspect-ratio:4/3;background:#eee9e1;overflow:hidden;border-radius:10px}
+.wmedia img{width:100%;height:100%;object-fit:cover;object-position:var(--pos,center 45%);display:block;transition:transform .4s ease}
+.wcard:hover .wmedia img{transform:scale(1.04)}
+.wmedia.err img{display:none}
+.wmedia .wfallback{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:16px;text-align:center;font-size:13px;color:var(--ink2);line-height:1.35}
+.wmedia.err .wfallback{display:flex}
+.wtag{position:absolute;top:12px;left:12px;padding:4px 10px;border-radius:10px;font-size:11.5px;font-weight:700;letter-spacing:.3px;text-transform:uppercase;color:#fff;background:#5c5c5c;z-index:2;box-shadow:0 2px 6px rgba(0,0,0,.15)}
 .wtag-proc{background:#a05a1e}.wtag-posle{background:#2e7d32}
-.wcard figcaption{padding:10px 12px}
-.wcard figcaption b{display:block;font-size:15px}
-.wcard figcaption span{font-size:13px;color:#666}
+.wcard figcaption{padding:12px 6px 4px;display:flex;flex-direction:column;gap:3px}
+.wcard figcaption b{display:block;font-size:15px;line-height:1.3;color:var(--ink)}
+.wcard figcaption span{font-size:13px;color:#666;line-height:1.4}
+
 #lightbox{position:fixed;inset:0;background:rgba(0,0,0,.85);display:flex;align-items:center;justify-content:center;z-index:1000}
 #lightbox[hidden]{display:none}
-#lightbox img{max-width:92%;max-height:92%;border-radius:8px}
+#lightbox img{max-width:92%;max-height:92%;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
 #lb-close{position:absolute;top:16px;right:24px;font-size:34px;color:#fff;background:none;border:none;cursor:pointer}
+
 .calc-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
 .calc-pane{display:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;overflow-x:auto}
 .calc-pane.on{display:block}
@@ -117,8 +129,9 @@ form .consent a{color:var(--accent)}
 .doc-out h4{margin:14px 0 6px}
 .doc-out p{margin:5px 0}
 .req-strip{margin:6px 0 14px;font-size:14px;color:var(--ink2)}
-.contacts-list{font-size:17px}
-.contacts-list a{color:var(--accent)}
+.contacts-list{font-size:17px;line-height:1.9}
+.contacts-list a{color:var(--accent);text-decoration:none}
+.contacts-list a:hover{text-decoration:underline}
 footer{background:#1e2b36;color:#cfd6dd;margin-top:40px}
 footer .in{max-width:1100px;margin:0 auto;padding:24px 16px;font-size:13.5px}
 footer a{color:#9fc2e0}
@@ -307,10 +320,10 @@ footer a{color:#9fc2e0}
 <section id="contacts" class="rv">
   <h2>Контакты</h2>
   <p class="contacts-list">
-    Телефон: <a href="tel:+79019002010">+7 (901) 900-20-10</a><br>
-    Email: <a href="mailto:info@servis-edelweiss.ru">info@servis-edelweiss.ru</a><br>
-    Telegram: <a href="#" id="tg-link">ссылка на профиль</a><br>
-    WhatsApp: кнопка «Отправить заявку в WhatsApp» в разделе «Документы»
+    Телефон: <a href="tel:+79019008010">+7 901 900-80-10</a><br>
+    WhatsApp: <a href="https://wa.me/79019008010" target="_blank" rel="noopener">+7 901 900-80-10</a><br>
+    Telegram: <a href="https://t.me/ShvetLana_Akh" target="_blank" rel="noopener">@ShvetLana_Akh</a><br>
+    Email: <a href="mailto:saakhayan@gmail.com">saakhayan@gmail.com</a>
   </p>
 </section>
 
@@ -324,6 +337,9 @@ footer a{color:#9fc2e0}
 <script>
 "use strict";
 /* ---------- НАШИ РАБОТЫ ---------- */
+/* Поле pos (необязательное) — точка фокуса для конкретной карточки.
+   Формат как у CSS object-position: "center 40%", "top", "center 60%" и т.п.
+   Если не указано — используется дефолт "center 45%" из CSS. */
 const WORKS = [
   {f:'fasad', img:'images/fasad-do-01.jpg', t:'Коробка из керамоблока', d:'Кладка наружных стен, навес крыльца', tag:'До'},
   {f:'fasad', img:'images/fasad-do-03.jpg', t:'Коробка готова', d:'Установлены окна и гаражные ворота', tag:'До'},
@@ -344,30 +360,52 @@ const WORKS = [
   {f:'uchastok', img:'images/uchastok-dorozhki-02.jpg', t:'Дорожки вдоль фасада', d:'Плитка, газон, посадки', tag:'После'},
   {f:'uchastok', img:'images/uchastok-dorozhki-03.jpg', t:'Садовые дорожки', d:'Плитка с розами, гранитный бордюр', tag:'После'}
 ];
+
 const g = document.getElementById('works-grid');
 function renderWorks(){
-  g.innerHTML = WORKS.map(w =>
-    '<figure class="wcard" data-f="'+w.f+'">'+
-    '<img src="'+w.img+'" alt="'+w.t+'" loading="lazy">'+
-    '<span class="wtag '+(w.tag==='После'?'wtag-posle':w.tag==='В работе'?'wtag-proc':'')+'">'+w.tag+'</span>'+
-    '<figcaption><b></b><span></span></figcaption></figure>'
-  ).join('');
-  g.querySelectorAll('.wcard').forEach((c,i)=>{
-    c.querySelector('b').textContent = WORKS[i].t;
-    c.querySelector('span').textContent = WORKS[i].d;
+  g.innerHTML = WORKS.map(w => {
+    const tagCls = w.tag === 'После' ? 'wtag-posle' : w.tag === 'В работе' ? 'wtag-proc' : '';
+    const posStyle = w.pos ? ' style="--pos:' + w.pos + '"' : '';
+    return '<figure class="wcard" data-f="' + w.f + '" tabindex="0">' +
+      '<div class="wmedia">' +
+        '<img src="' + w.img + '" alt="' + w.t + '" loading="lazy" decoding="async"' + posStyle +
+          ' onerror="this.parentNode.classList.add(\'err\')">' +
+        '<span class="wfallback">' + w.t + '</span>' +
+        '<span class="wtag ' + tagCls + '">' + w.tag + '</span>' +
+      '</div>' +
+      '<figcaption><b></b><span></span></figcaption>' +
+    '</figure>';
+  }).join('');
+  g.querySelectorAll('.wcard').forEach((c, i) => {
+    c.querySelector('figcaption b').textContent = WORKS[i].t;
+    c.querySelector('figcaption span').textContent = WORKS[i].d;
   });
 }
 renderWorks();
+
 document.querySelectorAll('.works-filter .wf-btn').forEach(b => b.onclick = () => {
   document.querySelectorAll('.works-filter .wf-btn').forEach(x => x.classList.remove('active'));
   b.classList.add('active');
   document.querySelectorAll('.wcard').forEach(c =>
     c.style.display = (b.dataset.f === 'all' || c.dataset.f === b.dataset.f) ? '' : 'none');
 });
+
 const lb = document.getElementById('lightbox');
 g.addEventListener('click', e => {
-  const im = e.target.closest('.wcard');
-  if (im) { lb.querySelector('img').src = im.querySelector('img').src; lb.hidden = false; }
+  const card = e.target.closest('.wcard');
+  if (!card) return;
+  const im = card.querySelector('img');
+  if (im && im.src) {
+    lb.querySelector('img').src = im.src;
+    lb.querySelector('img').alt = im.alt;
+    lb.hidden = false;
+  }
+});
+g.addEventListener('keydown', e => {
+  if (e.key === 'Enter' || e.key === ' ') {
+    const card = e.target.closest('.wcard');
+    if (card) { e.preventDefault(); card.click(); }
+  }
 });
 lb.onclick = e => { if (e.target === lb || e.target.id === 'lb-close') lb.hidden = true; };
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !lb.hidden) lb.hidden = true; });
@@ -510,7 +548,7 @@ document.getElementById('export-all-btn').onclick = () => exportCSV(CALCS);
 
 /* ---------- ЗАЯВКА И ДОКУМЕНТЫ ---------- */
 const WORKER_URL = 'https://aged-mouse-18c1.saakhayan.workers.dev/';
-const WA = ''; // заполните номером в формате 7XXXXXXXXXX, чтобы показать кнопку WhatsApp
+const WA = '79019008010';
 if (WA) document.getElementById('wa-btn').hidden = false;
 
 const form = document.getElementById('req-form');
@@ -542,7 +580,6 @@ form.addEventListener('submit', async e => {
   const r = getReq();
   const m = document.getElementById('req-msg');
 
-  // Валидация
   const required = ['r-name','r-phone','r-addr','r-type'];
   let ok = true;
   required.forEach(id => {
@@ -564,7 +601,6 @@ form.addEventListener('submit', async e => {
     return;
   }
 
-  // Сохраняем локально (для нумерации документов и истории)
   const arr = JSON.parse(localStorage.getItem('kv_requests') || '[]');
   arr.push({ n: arr.length + 1, d: new Date().toLocaleDateString('ru-RU'), ...r });
   localStorage.setItem('kv_requests', JSON.stringify(arr));
@@ -681,10 +717,6 @@ document.querySelectorAll('[data-doc]').forEach(b => b.onclick = () => {
   document.getElementById('doc-hide').onclick = () => { out.classList.remove('on'); out.innerHTML = ''; };
   out.scrollIntoView({block:'start',behavior:'smooth'});
 });
-document.getElementById('tg-link').onclick = e => {
-  e.preventDefault();
-  alert('Ссылка на Telegram-профиль пока не указана. Напишите на info@servis-edelweiss.ru.');
-};
 
 /* ---------- АНИМАЦИЯ СТРОЙКИ ---------- */
 const svg = document.getElementById('build-svg');
