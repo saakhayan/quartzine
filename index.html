@@ -71,7 +71,7 @@ h2{font-size:26px;margin:0 0 6px}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
 
-/* ---------- ГАЛЕРЕЯ РАБОТ (рамка + скругления + фокус) ---------- */
+/* галерея */
 .wf-btn{padding:8px 18px;border:1px solid #ccc;background:#fff;border-radius:20px;cursor:pointer;font-size:15px}
 .wf-btn.active{background:var(--ink);color:#fff;border-color:var(--ink)}
 .works-filter{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
@@ -96,19 +96,105 @@ h2{font-size:26px;margin:0 0 6px}
 #lightbox img{max-width:92%;max-height:92%;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
 #lb-close{position:absolute;top:16px;right:24px;font-size:34px;color:#fff;background:none;border:none;cursor:pointer}
 
+/* калькуляторы */
 .calc-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
 .calc-pane{display:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;overflow-x:auto}
 .calc-pane.on{display:block}
-table{border-collapse:collapse;width:100%;min-width:640px}
-th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;font-size:15px}
-th{background:#eee9e1}
-td input[type=number]{width:90px;padding:5px;border:1px solid var(--line);border-radius:6px;font:inherit}
+.calc-note{font-size:13.5px;color:var(--ink2);margin:0 0 14px;padding:10px 14px;background:#fdf8ef;border-left:3px solid var(--accent);border-radius:6px}
+table{border-collapse:collapse;width:100%;min-width:900px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;font-size:14px;vertical-align:middle}
+th{background:#eee9e1;font-weight:600}
+td input[type=number]{width:80px;padding:5px;border:1px solid var(--line);border-radius:6px;font:inherit}
 td.num,th.num{text-align:right;white-space:nowrap}
 tfoot td{font-weight:700;background:#f2efe8}
+.nh-cell{color:var(--ink2);font-size:13px}
+.work-cell{color:var(--ink)}
+.mat-cell{color:var(--accent);font-weight:600}
+.total-cell{font-weight:700;color:var(--ink)}
 .actions{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
-.preview{margin-top:12px;padding:12px 16px;border:1px dashed var(--accent);border-radius:10px;background:#fdf8ef;display:none}
+.preview{margin-top:12px;padding:14px 18px;border:1px dashed var(--accent);border-radius:10px;background:#fdf8ef;display:none}
 .preview.on{display:block}
-.preview b{font-size:18px}
+
+.sec-totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:14px 0 8px;padding:14px 18px;background:#fff;border:1px solid var(--line);border-radius:10px}
+.sec-totals .item{display:flex;flex-direction:column;gap:2px}
+.sec-totals .lbl{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;color:var(--ink2)}
+.sec-totals .val{font-size:19px;font-weight:700;color:var(--ink)}
+.sec-totals .val.accent{color:var(--accent)}
+.sec-totals .val.big{font-size:22px}
+
+.pv-head{font-size:16px;font-weight:700;margin:0 0 10px;color:var(--ink)}
+.pv-totals{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin-bottom:14px}
+.pv-row{display:flex;justify-content:space-between;padding:4px 0;font-size:14px}
+.pv-row span:last-child{font-weight:600}
+.pv-total{display:flex;justify-content:space-between;padding-top:8px;margin-top:6px;border-top:1px solid var(--line);font-weight:700;font-size:16px;color:var(--ink)}
+.pv-mats-title{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--ink2);margin:10px 0 6px}
+.pv-empty{font-size:13px;color:var(--ink2);font-style:italic;margin-top:6px}
+.mat-summary{width:100%;min-width:0;border-collapse:collapse;font-size:13px;background:#fff;border:1px solid var(--line);border-radius:6px;margin-bottom:10px}
+.mat-summary th{background:#f2efe8;padding:6px 8px;text-align:left;font-weight:600;font-size:12px}
+.mat-summary td{padding:5px 8px;border-top:1px solid var(--line)}
+.mat-summary .num{text-align:right;white-space:nowrap}
+.mat-summary .sup-cell{font-size:12px;color:var(--ink2);line-height:1.35}
+
+/* блок начислений */
+.accrual-card{margin-top:20px}
+.accrual-title{font-size:19px;margin:0 0 12px}
+.accrual-mode{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:10px 14px;background:#fdf8ef;border-left:3px solid var(--accent);border-radius:6px;margin-bottom:14px;font-size:14px}
+.accrual-mode-label{font-weight:600;color:var(--ink)}
+.radio-inline{display:inline-flex;align-items:center;gap:6px;cursor:pointer;color:var(--ink)}
+.radio-inline input{width:auto;margin:0}
+.accrual-table{width:100%;min-width:0;border-collapse:collapse;font-size:15px}
+.accrual-table td{padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+.accrual-table td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.accrual-head td{background:#eee9e1;font-weight:700;font-size:12px;letter-spacing:.5px;text-transform:uppercase;color:var(--ink)}
+.accrual-subtotal td{font-weight:700;background:#f2efe8}
+.accrual-grand td{font-size:17px;font-weight:700;background:var(--ink);color:#fff;border-bottom:none}
+.accrual-grand td:last-child{color:#f4d9a8}
+.accrual-rate{font-size:12px;color:var(--ink2);font-weight:400;margin-left:6px}
+.accrual-note{font-size:13px;color:var(--ink2);line-height:1.5;margin:12px 0 0;padding-top:12px;border-top:1px dashed var(--line)}
+
+/* график работ */
+.schedule-controls{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;margin-bottom:14px}
+.sched-field{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--ink2)}
+.sched-field input{padding:7px 10px;border:1px solid var(--line);border-radius:6px;font:inherit;font-size:14px;color:var(--ink)}
+.sched-summary{margin-left:auto;font-size:14px;color:var(--ink);font-weight:600}
+.sched-summary b{color:var(--accent)}
+.gantt-legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--ink2);margin-bottom:10px}
+.gantt-legend span{display:inline-flex;align-items:center;gap:6px}
+.gantt-legend i{display:inline-block;width:14px;height:10px;border-radius:3px}
+.gantt-wrap{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:16px}
+.gantt{font-size:13px;display:flex;flex-direction:column;position:relative}
+.gantt-row-head{display:flex;align-items:stretch;border-bottom:1px solid var(--line);background:#f2efe8}
+.gantt-row-head .glabel{flex:0 0 210px;padding:8px 12px;font-size:11px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;color:var(--ink2)}
+.gantt-scale{flex:1;position:relative;display:flex;justify-content:space-between;padding:8px 12px;font-size:11px;color:var(--ink2)}
+.gantt-scale span{position:relative;white-space:nowrap}
+.gantt-group{padding:7px 12px;font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#fff;background:#566573}
+.gantt-group--build{background:#2c3e50}
+.gantt-group--finish{background:#b3793d}
+.gantt-group--land{background:#7c9a7a}
+.gantt-row{display:flex;align-items:stretch;border-bottom:1px solid var(--line)}
+.gantt-row:last-child{border-bottom:none}
+.glabel{flex:0 0 210px;padding:9px 12px;color:var(--ink);font-size:13px;line-height:1.3}
+.gtrack{flex:1;position:relative;min-height:36px;background-image:repeating-linear-gradient(to right,rgba(0,0,0,.03) 0 1px,transparent 1px 25%)}
+.gbar{position:absolute;top:8px;bottom:8px;border-radius:4px;min-width:4px;display:flex;align-items:center;padding:0 6px;color:#fff;font-size:11px;font-weight:600;overflow:hidden;white-space:nowrap}
+.gbar-days{opacity:.9}
+.gtoday{position:absolute;top:0;bottom:0;width:2px;background:rgba(229,62,62,.7);pointer-events:none;z-index:2}
+.gtoday::before{content:'';position:absolute;top:-2px;left:-4px;width:10px;height:10px;background:rgba(229,62,62,.9);border-radius:50%}
+.gantt-empty{padding:32px 16px;text-align:center;color:var(--ink2);font-style:italic;font-size:14px}
+.sched-table-title{font-size:15px;margin:20px 0 10px}
+.sched-table{width:100%;min-width:720px;border-collapse:collapse;font-size:14px}
+.sched-table th{background:#eee9e1;padding:8px 10px;text-align:left;font-weight:600}
+.sched-table td{padding:8px 10px;border-top:1px solid var(--line);vertical-align:middle}
+.sched-table td.num{text-align:right;white-space:nowrap}
+.sched-table tr.grp-row td{background:#f2efe8;font-weight:700;font-size:12px;letter-spacing:.4px;text-transform:uppercase;color:var(--ink2);padding:6px 10px}
+.sched-table tr.total-row td{background:#fdf8ef;font-weight:700;border-top:2px solid var(--accent)}
+.sched-note{font-size:12.5px;color:var(--ink2);line-height:1.5;margin:12px 0 0;font-style:italic}
+@media (max-width:760px){
+  .glabel,.gantt-row-head .glabel{flex-basis:130px;font-size:12px;padding:8px}
+  .gantt-scale{font-size:10px;padding:6px 8px}
+  .gbar{padding:0 4px;font-size:10px}
+  .sched-summary{width:100%;margin-left:0;order:3}
+}
+
 .docs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
 .doc-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
 .doc-card h3{margin:0 0 10px;font-size:19px}
@@ -135,6 +221,12 @@ form .consent a{color:var(--accent)}
 footer{background:#1e2b36;color:#cfd6dd;margin-top:40px}
 footer .in{max-width:1100px;margin:0 auto;padding:24px 16px;font-size:13.5px}
 footer a{color:#9fc2e0}
+
+/* выбор технологии */
+.tech-block{display:flex;flex-wrap:wrap;gap:12px;padding:12px 14px;background:#fdf8ef;border-left:3px solid var(--accent);border-radius:6px;margin-bottom:14px}
+.tech-field{display:flex;flex-direction:column;gap:3px;flex:1 1 200px;min-width:180px}
+.tech-field label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;color:var(--ink2)}
+.tech-field select{padding:7px 10px;border:1px solid var(--line);border-radius:6px;font:inherit;font-size:14px;background:#fff;color:var(--ink)}
 </style>
 </head>
 <body>
@@ -148,6 +240,7 @@ footer a{color:#9fc2e0}
       <a href="#works">Наши работы</a>
       <a href="#calc">Калькуляторы</a>
       <a href="#stages">Смета по этапам</a>
+      <a href="#schedule">График работ</a>
       <a href="#docs">Документы</a>
       <a href="#contacts">Контакты</a>
     </nav>
@@ -240,27 +333,89 @@ footer a{color:#9fc2e0}
 
 <section id="calc" class="rv">
   <h2>Калькуляторы</h2>
-  <p class="sub">Введите объёмы — калькулятор сразу посчитает стоимость по каждому разделу и перенесёт её в смету по этапам.</p>
+  <p class="sub">Введите объёмы — калькулятор сразу посчитает работу, материалы, нормочасы и перенесёт суммы в смету по этапам.</p>
+  <p class="calc-note">Расценки разделены: <b>работа</b> и <b>материалы</b>. Нормочасы — трудозатраты по каждой позиции. Для раздела «Дом (коробка)» можно выбрать технологию — фундамент, стены и кровлю. Чистовые материалы (плитка, ламинат, сантехника, окна, двери) — по выбору заказчика, уточняются в смете.</p>
   <div class="calc-tabs" id="calc-tabs"></div>
   <div id="calc-panes"></div>
 </section>
 
 <section id="stages" class="rv">
   <h2>Смета по этапам</h2>
-  <p class="sub">Итоги всех разделов собираются по этапам работ. Надзор — 5% от суммы работ.</p>
+  <p class="sub">Прямые затраты по этапам: нормочасы, работа, материалы. Начисления и итог с НДС — в блоке ниже.</p>
   <div class="doc-card">
     <table id="stages-table">
-      <thead><tr><th>Этап</th><th class="num">Сумма, ₽</th></tr></thead>
+      <thead>
+        <tr>
+          <th>Этап</th>
+          <th class="num">Нормочасы</th>
+          <th class="num">Работа, ₽</th>
+          <th class="num">Материалы, ₽</th>
+          <th class="num">Прямые затраты, ₽</th>
+        </tr>
+      </thead>
       <tbody></tbody>
-      <tfoot>
-        <tr><td>Технический надзор (5%)</td><td class="num" id="st-nadzor">0</td></tr>
-        <tr><td>ИТОГО по проекту</td><td class="num" id="st-total">0</td></tr>
-      </tfoot>
     </table>
     <div class="actions">
       <button class="btn" id="transfer-btn">Показать смету</button>
       <button class="btn ghost" id="export-all-btn">Выгрузить всю смету (CSV)</button>
     </div>
+  </div>
+
+  <div class="doc-card accrual-card">
+    <h3 class="accrual-title">Начисления и итог</h3>
+    <div class="accrual-mode">
+      <span class="accrual-mode-label">Налоговый режим:</span>
+      <label class="radio-inline"><input type="radio" name="tax-mode" value="usn" checked> УСН (без НДС)</label>
+      <label class="radio-inline"><input type="radio" name="tax-mode" value="osno"> ОСНО (НДС 20%)</label>
+    </div>
+    <table id="accrual-table" class="accrual-table">
+      <tbody></tbody>
+    </table>
+    <p class="accrual-note">
+      Транспорт — 3% от стоимости материалов. Накладные — 12% от прямых затрат (ПЗ). Сметная прибыль — 10% от ПЗ + НР. Зимнее удорожание и временные здания — 2% от ПЗ. Непредвиденные — 2% от итога без НДС. Технический надзор — 5% от ПЗ (отдельной строкой). Для УСН с 2025 года при доходах свыше 60 млн ₽/год появляется обязанность платить НДС (5% или 7%).
+    </p>
+  </div>
+</section>
+
+<section id="schedule" class="rv">
+  <h2>График работ</h2>
+  <p class="sub">Предварительный график по этапам. Длительность — по нормочасам и составу бригады. Зависит от объёмов в калькуляторах.</p>
+
+  <div class="doc-card">
+    <div class="schedule-controls">
+      <label class="sched-field">Дата старта
+        <input type="date" id="sched-start">
+      </label>
+      <label class="sched-field">Бригада, чел.
+        <input type="number" id="sched-crew" value="4" min="1" max="20">
+      </label>
+      <span class="sched-summary" id="sched-summary"></span>
+    </div>
+
+    <div class="gantt-legend" id="gantt-legend"></div>
+
+    <div class="gantt-wrap">
+      <div class="gantt" id="gantt"></div>
+    </div>
+
+    <h3 class="sched-table-title">Таблица этапов</h3>
+    <div style="overflow-x:auto">
+      <table class="sched-table" id="sched-table">
+        <thead>
+          <tr>
+            <th>Этап</th>
+            <th class="num">Нормочасы</th>
+            <th class="num">Длит., дн.</th>
+            <th>Старт</th>
+            <th>Финиш</th>
+            <th class="num">Прямые затраты, ₽</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <p class="sched-note">График предварительный. Точные сроки фиксируются в договоре и зависят от поставок материалов, погоды и состава бригады. Этапы с нулевым объёмом не показаны.</p>
   </div>
 </section>
 
@@ -289,6 +444,11 @@ footer a{color:#9fc2e0}
         <div class="fg"><label for="r-date">Желаемая дата начала</label><input id="r-date" name="date" type="date"></div>
         <div class="fg"><label for="r-desc">Описание работ</label><textarea id="r-desc" name="desc" rows="3"></textarea></div>
         <div class="fg"><label for="r-amount">Ориентировочная сумма, ₽ (можно взять из сметы)</label><input id="r-amount" name="amount" type="number" min="0"></div>
+        <div class="fg">
+          <label for="r-project">Проект дома (если есть) — PDF, DWG, DXF, JPG, ZIP</label>
+          <input id="r-project" name="project" type="file" accept=".pdf,.dwg,.dxf,.jpg,.jpeg,.png,.zip">
+          <div id="r-project-info" style="font-size:12px;color:var(--ink2);margin-top:4px"></div>
+        </div>
         <div class="fg">
           <label class="consent" for="r-consent">
             <input type="checkbox" id="r-consent" name="consent" required>
@@ -336,10 +496,8 @@ footer a{color:#9fc2e0}
 
 <script>
 "use strict";
-/* ---------- НАШИ РАБОТЫ ---------- */
-/* Поле pos (необязательное) — точка фокуса для конкретной карточки.
-   Формат как у CSS object-position: "center 40%", "top", "center 60%" и т.п.
-   Если не указано — используется дефолт "center 45%" из CSS. */
+
+/* ---------- ГАЛЕРЕЯ РАБОТ ---------- */
 const WORKS = [
   {f:'fasad', img:'fasad-do-01.jpg', t:'Коробка из керамоблока', d:'Кладка наружных стен, навес крыльца', tag:'До'},
   {f:'fasad', img:'fasad-do-03.jpg', t:'Коробка готова', d:'Установлены окна и гаражные ворота', tag:'До'},
@@ -360,7 +518,6 @@ const WORKS = [
   {f:'uchastok', img:'uchastok-landshaft-02.jpg', t:'Благоустройство участка', d:'Плитка, газон, посадки', tag:'После'},
   {f:'uchastok', img:'uchastok-dorozhki-03.jpg', t:'Садовые дорожки', d:'Плитка с розами, гранитный бордюр', tag:'После'}
 ];
-
 const g = document.getElementById('works-grid');
 function renderWorks(){
   g.innerHTML = WORKS.map(w => {
@@ -382,14 +539,12 @@ function renderWorks(){
   });
 }
 renderWorks();
-
 document.querySelectorAll('.works-filter .wf-btn').forEach(b => b.onclick = () => {
   document.querySelectorAll('.works-filter .wf-btn').forEach(x => x.classList.remove('active'));
   b.classList.add('active');
   document.querySelectorAll('.wcard').forEach(c =>
     c.style.display = (b.dataset.f === 'all' || c.dataset.f === b.dataset.f) ? '' : 'none');
 });
-
 const lb = document.getElementById('lightbox');
 g.addEventListener('click', e => {
   const card = e.target.closest('.wcard');
@@ -410,65 +565,350 @@ g.addEventListener('keydown', e => {
 lb.onclick = e => { if (e.target === lb || e.target.id === 'lb-close') lb.hidden = true; };
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !lb.hidden) lb.hidden = true; });
 
+/* ---------- ТЕХНОЛОГИИ ДОМА (варианты) ---------- */
+const HOUSE_TECH_ROWS = {
+  foundation: {
+    tape: [
+      {n:'Подушка из щебня и песка', u:'м²', st:'Фундамент', v:140, work:260, nh:0.32, mats:[
+        {n:'Щебень фр. 20–40', u:'м³', q:0.15, p:2200, sup:'Петрович / СтройПарк / Мосбетон'},
+        {n:'Песок строительный', u:'м³', q:0.15, p:1100, sup:'Петрович / СтройПарк / Мосбетон'},
+        {n:'Геотекстиль', u:'м²', q:1.05, p:45, sup:'Петрович / ВсеИнструменты'}
+      ]},
+      {n:'Монолитный ленточный фундамент', u:'м.п.', st:'Фундамент', v:50, work:3800, nh:2.6, mats:[
+        {n:'Бетон B25 (доставка)', u:'м³', q:0.35, p:7200, sup:'Мосбетон / Бетон-База'},
+        {n:'Арматура A500 ⌀12', u:'кг', q:35, p:85, sup:'Петрович / Моспромсталь'},
+        {n:'Опалубка (амортизация)', u:'м²', q:1.5, p:350, sup:'Петрович / СтройПарк'},
+        {n:'Гидроизоляция рулонная', u:'м²', q:1.2, p:200, sup:'Петрович / ТехноНИКОЛЬ'}
+      ]}
+    ],
+    mono: [
+      {n:'Подушка из щебня и песка', u:'м²', st:'Фундамент', v:140, work:260, nh:0.32, mats:[
+        {n:'Щебень фр. 20–40', u:'м³', q:0.15, p:2200, sup:'Петрович / СтройПарк / Мосбетон'},
+        {n:'Песок строительный', u:'м³', q:0.15, p:1100, sup:'Петрович / СтройПарк / Мосбетон'},
+        {n:'Геотекстиль', u:'м²', q:1.05, p:45, sup:'Петрович / ВсеИнструменты'}
+      ]},
+      {n:'Монолитная ж/б плита фундамента', u:'м²', st:'Фундамент', v:140, work:2900, nh:2.2, mats:[
+        {n:'Бетон B25 (доставка)', u:'м³', q:0.18, p:7200, sup:'Мосбетон / Бетон-База'},
+        {n:'Арматура A500 ⌀12', u:'кг', q:25, p:85, sup:'Петрович / Моспромсталь'},
+        {n:'Опалубка (амортизация)', u:'м²', q:1.1, p:350, sup:'Петрович / СтройПарк'},
+        {n:'Гидроизоляция рулонная', u:'м²', q:1.2, p:200, sup:'Петрович / ТехноНИКОЛЬ'}
+      ]}
+    ],
+    pile: [
+      {n:'Сваи ж/б (бурение, монтаж)', u:'шт', st:'Фундамент', v:35, work:2200, nh:0.9, mats:[
+        {n:'Свая ж/б 3 м', u:'шт', q:1, p:8500, sup:'ЖБИ-1 / МосЖБИ'},
+        {n:'Оголовник', u:'шт', q:1, p:900, sup:'Петрович / ВсеИнструменты'}
+      ]},
+      {n:'Монолитный ростверк', u:'м.п.', st:'Фундамент', v:50, work:1900, nh:1.2, mats:[
+        {n:'Бетон B25 (доставка)', u:'м³', q:0.15, p:7200, sup:'Мосбетон / Бетон-База'},
+        {n:'Арматура A500 ⌀10–12', u:'кг', q:18, p:85, sup:'Петрович / Моспромсталь'},
+        {n:'Опалубка (амортизация)', u:'м²', q:0.6, p:350, sup:'Петрович / СтройПарк'}
+      ]}
+    ]
+  },
+  walls: {
+    ceram: [
+      {n:'Стены из керамоблока', u:'м²', st:'Коробка и перекрытия', v:200, work:1300, nh:1.4, mats:[
+        {n:'Керамоблок 380 мм', u:'шт', q:18.2, p:130, sup:'Петрович / Керакам / ЛСР'},
+        {n:'Раствор кладочный', u:'м³', q:0.02, p:5500, sup:'Мосбетон / Основит'},
+        {n:'Сетка кладочная', u:'м²', q:2, p:35, sup:'Петрович / ВсеИнструменты'}
+      ]}
+    ],
+    brick: [
+      {n:'Стены из кирпича', u:'м²', st:'Коробка и перекрытия', v:200, work:2200, nh:1.8, mats:[
+        {n:'Кирпич рядовой', u:'шт', q:55, p:25, sup:'Петрович / ЛСР / Винербергер'},
+        {n:'Раствор кладочный', u:'м³', q:0.03, p:5500, sup:'Мосбетон / Основит'},
+        {n:'Сетка кладочная', u:'м²', q:2, p:35, sup:'Петрович'}
+      ]}
+    ],
+    gas: [
+      {n:'Стены из газобетона', u:'м²', st:'Коробка и перекрытия', v:200, work:1000, nh:1.1, mats:[
+        {n:'Газобетон D500 300 мм', u:'шт', q:12, p:230, sup:'Петрович / Bonolit / ЛСР'},
+        {n:'Клей для газобетона', u:'кг', q:6, p:18, sup:'Петрович / Ceresit / Основит'},
+        {n:'Сетка кладочная', u:'м²', q:2, p:35, sup:'Петрович'}
+      ]}
+    ],
+    frame: [
+      {n:'Каркасные стены', u:'м²', st:'Коробка и перекрытия', v:200, work:900, nh:0.9, mats:[
+        {n:'Пиломатериал (доска 50×150)', u:'м³', q:0.06, p:22000, sup:'Петрович / ЛесПром'},
+        {n:'ОСП-3 12 мм', u:'м²', q:2.1, p:750, sup:'Петрович / Kronospan'},
+        {n:'Утеплитель 150 мм', u:'м²', q:1.05, p:1100, sup:'Петрович / ТехноНИКОЛЬ / Роквул'},
+        {n:'Ветрозащита + пароизоляция', u:'м²', q:2.1, p:180, sup:'Петрович / ТехноНИКОЛЬ'},
+        {n:'Крепёж', u:'м²', q:1, p:120, sup:'Петрович / ВсеИнструменты'}
+      ]}
+    ]
+  },
+  roof: {
+    metal: [
+      {n:'Стропильная система кровли', u:'м²', st:'Кровля', v:180, work:1150, nh:0.85, mats:[
+        {n:'Пиломатериал (доска, брус)', u:'м³', q:0.045, p:22000, sup:'Петрович / ЛесПром'},
+        {n:'Крепёж, антисептик', u:'м²', q:1, p:85, sup:'Петрович / ВсеИнструменты'}
+      ]},
+      {n:'Металлочерепица, водостоки', u:'м²', st:'Кровля', v:180, work:1000, nh:0.6, mats:[
+        {n:'Металлочерепица', u:'м²', q:1.1, p:750, sup:'Петрович / Металл Профиль / Grand Line'},
+        {n:'Доборные элементы', u:'м.п.', q:1, p:450, sup:'Петрович / Металл Профиль'},
+        {n:'Водосточная система', u:'м.п.', q:0.3, p:950, sup:'Петрович / Металл Профиль'},
+        {n:'Кровельный крепёж', u:'м²', q:1, p:90, sup:'Петрович'}
+      ]}
+    ],
+    shingle: [
+      {n:'Стропильная система + обрешётка', u:'м²', st:'Кровля', v:180, work:1250, nh:0.95, mats:[
+        {n:'Пиломатериал', u:'м³', q:0.05, p:22000, sup:'Петрович / ЛесПром'},
+        {n:'ОСП-3', u:'м²', q:1.05, p:750, sup:'Петрович / Kronospan'},
+        {n:'Крепёж, антисептик', u:'м²', q:1, p:100, sup:'Петрович'}
+      ]},
+      {n:'Гибкая черепица', u:'м²', st:'Кровля', v:180, work:1400, nh:0.8, mats:[
+        {n:'Гибкая черепица', u:'м²', q:1.1, p:900, sup:'Петрович / ТехноНИКОЛЬ / Iko'},
+        {n:'Подкладочный ковёр', u:'м²', q:1.1, p:200, sup:'Петрович / ТехноНИКОЛЬ'},
+        {n:'Доборные элементы', u:'м.п.', q:1, p:450, sup:'Петрович / ТехноНИКОЛЬ'}
+      ]}
+    ]
+  }
+};
+
+function getHouseRows(){
+  const fSel = document.getElementById('tech-foundation');
+  const wSel = document.getElementById('tech-walls');
+  const rSel = document.getElementById('tech-roof');
+  const tech = {
+    foundation: (fSel && fSel.value) || 'tape',
+    walls: (wSel && wSel.value) || 'ceram',
+    roof: (rSel && rSel.value) || 'metal'
+  };
+  return [
+    {n:'Геодезическая разбивка и планировка', u:'м²', st:'Подготовительные работы', v:140, work:90, nh:0.05, mats:[]},
+    {n:'Земляные работы, выемка грунта', u:'м³', st:'Фундамент', v:60, work:480, nh:0.09, mats:[]},
+    ...HOUSE_TECH_ROWS.foundation[tech.foundation],
+    ...HOUSE_TECH_ROWS.walls[tech.walls],
+    {n:'Монолитное ж/б перекрытие', u:'м²', st:'Коробка и перекрытия', v:140, work:1400, nh:1.8, mats:[
+      {n:'Бетон B25 (доставка)', u:'м³', q:0.12, p:7000, sup:'Мосбетон / Бетон-База'},
+      {n:'Арматура A500 ⌀10–12', u:'кг', q:15, p:80, sup:'Петрович / Моспромсталь'},
+      {n:'Опалубка (амортизация)', u:'м²', q:1, p:340, sup:'Петрович / СтройПарк'}
+    ]},
+    ...HOUSE_TECH_ROWS.roof[tech.roof]
+  ];
+}
+function techSelectorHTML(){
+  return '<div class="tech-block">' +
+    '<div class="tech-field"><label for="tech-foundation">Фундамент</label><select id="tech-foundation">' +
+      '<option value="tape">Ленточный</option>' +
+      '<option value="mono">Монолитная плита</option>' +
+      '<option value="pile">Свайно-ростверковый</option>' +
+    '</select></div>' +
+    '<div class="tech-field"><label for="tech-walls">Материал стен</label><select id="tech-walls">' +
+      '<option value="ceram">Керамоблок</option>' +
+      '<option value="brick">Кирпич</option>' +
+      '<option value="gas">Газобетон</option>' +
+      '<option value="frame">Каркас</option>' +
+    '</select></div>' +
+    '<div class="tech-field"><label for="tech-roof">Кровля</label><select id="tech-roof">' +
+      '<option value="metal">Металлочерепица</option>' +
+      '<option value="shingle">Гибкая черепица</option>' +
+    '</select></div>' +
+  '</div>';
+}
+function rebuildHousePane(){
+  const pane = document.getElementById('pane-house');
+  if (!pane) return;
+  const tbody = pane.querySelector('tbody');
+  const oldByName = {};
+  tbody.querySelectorAll('tr.main').forEach(tr => {
+    const name = tr.querySelector('td').textContent;
+    const q = parseFloat(tr.querySelector('input').value) || 0;
+    oldByName[name] = q;
+  });
+  const newRows = getHouseRows();
+  CALCS[0].rows = newRows;
+  tbody.innerHTML = newRows.map((r, ri) => {
+    const v = oldByName[r.n] !== undefined ? oldByName[r.n] : (r.v || 0);
+    return '<tr class="main" data-st="'+r.st+'">'+
+      '<td>'+r.n+'</td>'+
+      '<td>'+r.u+'</td>'+
+      '<td><input type="number" min="0" step="0.1" data-i="'+ri+'" value="'+v+'"></td>'+
+      '<td class="num nh-cell">0</td>'+
+      '<td class="num work-cell">0</td>'+
+      '<td class="num mat-cell">0</td>'+
+      '<td class="num total-cell">0</td>'+
+    '</tr>';
+  }).join('');
+  recalcSection('house');
+  renderAccruals();
+  renderSchedule();
+}
+
 /* ---------- КАЛЬКУЛЯТОРЫ ---------- */
 const CALCS = [
- {id:'house', title:'Дом (коробка)', rows:[
-  {n:'Геодезическая разбивка и планировка', u:'м²', p:150, st:'Подготовительные работы', v:140},
-  {n:'Земляные работы, выемка грунта', u:'м³', p:1200, st:'Фундамент', v:60},
-  {n:'Подушка из щебня и песка с трамбовкой', u:'м²', p:900, st:'Фундамент', v:140},
-  {n:'Монолитная ж/б плита фундамента', u:'м²', p:7800, st:'Фундамент', v:140},
-  {n:'Стены из керамоблока', u:'м²', p:4200, st:'Коробка и перекрытия', v:200},
-  {n:'Монолитное ж/б перекрытие', u:'м²', p:3600, st:'Коробка и перекрытия', v:140},
-  {n:'Стропильная система кровли', u:'м²', p:2400, st:'Кровля', v:180},
-  {n:'Кровельное покрытие, водостоки', u:'м²', p:3100, st:'Кровля', v:180}
- ]},
+ {id:'house', title:'Дом (коробка)', rows:[]},
  {id:'otdelka', title:'Внутренняя отделка', rows:[
-  {n:'Выравнивание стен гипсовой штукатуркой', u:'м²', p:850, st:'Отделочные работы', v:150},
-  {n:'Отделка потолков, окраска', u:'м²', p:750, st:'Отделочные работы', v:62},
-  {n:'Стяжка пола', u:'м²', p:1100, st:'Отделочные работы', v:62},
-  {n:'Покрытие пола (ламинат/инженерная доска)', u:'м²', p:1300, st:'Отделочные работы', v:62},
-  {n:'Плитка на стены', u:'м²', p:1800, st:'Отделочные работы', v:11},
-  {n:'Электромонтаж, точка', u:'шт', p:1500, st:'Инженерные сети', v:85},
-  {n:'Сантехприборы, точка', u:'шт', p:6500, st:'Инженерные сети', v:18},
-  {n:'Радиатор отопления', u:'шт', p:5500, st:'Инженерные сети', v:8}
+  {n:'Выравнивание стен гипсовой штукатуркой', u:'м²', st:'Отделочные работы', v:150, work:550, nh:0.9, mats:[
+    {n:'Смесь гипсовая (30 кг)', u:'мешок', q:0.2, p:490, sup:'Петрович / Knauf / Волма / Основит'},
+    {n:'Грунтовка', u:'л', q:0.15, p:90, sup:'Петрович / Ceresit / Основит'},
+    {n:'Маяки, уголки', u:'м²', q:1, p:35, sup:'Петрович / ВсеИнструменты'}
+  ]},
+  {n:'Отделка потолков, окраска', u:'м²', st:'Отделочные работы', v:62, work:550, nh:0.55, mats:[
+    {n:'Шпаклёвка', u:'кг', q:0.5, p:55, sup:'Петрович / Knauf / Ceresit / Волма'},
+    {n:'Краска', u:'л', q:0.3, p:350, sup:'Петрович / Леруа Мерлен / Tikkurila'},
+    {n:'Грунтовка', u:'л', q:0.15, p:90, sup:'Петрович / Ceresit / Основит'}
+  ]},
+  {n:'Стяжка пола', u:'м²', st:'Отделочные работы', v:62, work:380, nh:0.7, mats:[
+    {n:'Смесь для стяжки (40 кг)', u:'мешок', q:2.3, p:310, sup:'Петрович / Основит / Ceresit / Волма'},
+    {n:'Сетка армирующая', u:'м²', q:1, p:60, sup:'Петрович / ВсеИнструменты'},
+    {n:'Плёнка, демпферная лента', u:'м²', q:1, p:40, sup:'Петрович / ВсеИнструменты'},
+    {n:'Грунтовка', u:'л', q:0.15, p:90, sup:'Петрович / Ceresit / Основит'}
+  ]},
+  {n:'Покрытие пола (ламинат/инженерная доска)', u:'м²', st:'Отделочные работы', v:62, work:250, nh:0.45, mats:[
+    {n:'Ламинат 33 класс', u:'м²', q:1.07, p:1000, sup:'Петрович / Леруа Мерлен / Таркетт'},
+    {n:'Подложка', u:'м²', q:1, p:110, sup:'Петрович / Леруа Мерлен'},
+    {n:'Плинтус', u:'м.п.', q:1, p:230, sup:'Петрович / Леруа Мерлен'},
+    {n:'Крепёж', u:'м²', q:1, p:30, sup:'Петрович / ВсеИнструменты'}
+  ]},
+  {n:'Плитка на стены', u:'м²', st:'Отделочные работы', v:11, work:500, nh:1.1, mats:[
+    {n:'Плитка керамическая', u:'м²', q:1.1, p:600, sup:'Петрович / Керама Марацци / Cersanit / Леруа Мерлен'},
+    {n:'Клей плиточный (25 кг)', u:'мешок', q:0.16, p:550, sup:'Петрович / Ceresit / Основит'},
+    {n:'Затирка', u:'кг', q:0.4, p:300, sup:'Петрович / Ceresit / Керама Марацци'},
+    {n:'Гидроизоляция обмазочная', u:'кг', q:1.4, p:400, sup:'Петрович / ТехноНИКОЛЬ / Ceresit'}
+  ]},
+  {n:'Электромонтаж, точка', u:'шт', st:'Инженерные сети', v:85, work:1100, nh:1.6, mats:[
+    {n:'Кабель 3×2,5', u:'м', q:14, p:140, sup:'ЭТМ / ВсеИнструменты / Петрович'},
+    {n:'Подрозетник, распаячная коробка', u:'шт', q:1, p:120, sup:'ЭТМ / ВсеИнструменты / Петрович'},
+    {n:'Автомат/УЗО (на точку)', u:'шт', q:1, p:350, sup:'ЭТМ / ВсеИнструменты / Петрович'},
+    {n:'Клипсы, гофра, расходники', u:'компл.', q:1, p:80, sup:'ЭТМ / ВсеИнструменты / Петрович'}
+  ]},
+  {n:'Сантехприборы, точка', u:'шт', st:'Инженерные сети', v:18, work:3500, nh:2.2, mats:[
+    {n:'Труба PPR', u:'м', q:8, p:180, sup:'ВсеИнструменты / Сантехника-Онлайн / Valtec / Петрович'},
+    {n:'Фитинги', u:'компл.', q:1, p:800, sup:'ВсеИнструменты / Сантехника-Онлайн / Valtec / Петрович'},
+    {n:'Арматура (краны, коллекторы)', u:'компл.', q:1, p:2200, sup:'ВсеИнструменты / Сантехника-Онлайн / Петрович'},
+    {n:'Герметики, лента, расходники', u:'компл.', q:1, p:200, sup:'Петрович / ВсеИнструменты'}
+  ]},
+  {n:'Радиатор отопления', u:'шт', st:'Инженерные сети', v:8, work:2800, nh:1.8, mats:[
+    {n:'Радиатор стальной панельный', u:'шт', q:1, p:8000, sup:'ВсеИнструменты / Сантехника-Онлайн / Петрович'},
+    {n:'Кронштейны, кран, термоголовка', u:'шт', q:1, p:2200, sup:'ВсеИнструменты / Сантехника-Онлайн'},
+    {n:'Труба, фитинг', u:'шт', q:1, p:1200, sup:'ВсеИнструменты / Сантехника-Онлайн / Valtec'}
+  ]}
  ]},
  {id:'fasad', title:'Внешняя отделка', rows:[
-  {n:'Утепление фасада 100 мм', u:'м²', p:950, st:'Фасад', v:180},
-  {n:'Облицовка фасадным кирпичом', u:'м²', p:3900, st:'Фасад', v:180},
-  {n:'Подшивка софитов, отливы', u:'м.п.', p:750, st:'Фасад', v:42},
-  {n:'Монтаж водосточной системы', u:'м.п.', p:900, st:'Фасад', v:42},
-  {n:'Окна и двери, монтаж', u:'шт', p:12000, st:'Фасад', v:8}
+  {n:'Утепление фасада 100 мм', u:'м²', st:'Фасад', v:180, work:500, nh:0.55, mats:[
+    {n:'Минвата 100 мм', u:'м²', q:1.05, p:750, sup:'Петрович / ТехноНИКОЛЬ / Роквул / СтройПарк'},
+    {n:'Клей для минваты', u:'кг', q:5, p:30, sup:'Петрович / Ceresit / Основит'},
+    {n:'Дюбели-грибки', u:'шт', q:6, p:8, sup:'Петрович / ВсеИнструменты'},
+    {n:'Сетка армирующая', u:'м²', q:1.1, p:120, sup:'Петрович / ВсеИнструменты'},
+    {n:'Грунтовка', u:'л', q:0.2, p:90, sup:'Петрович / Ceresit / Основит'}
+  ]},
+  {n:'Облицовка фасадным кирпичом', u:'м²', st:'Фасад', v:180, work:1700, nh:1.7, mats:[
+    {n:'Кирпич фасадный', u:'шт', q:52, p:45, sup:'Петрович / ЛСР / Керакам / Винербергер'},
+    {n:'Раствор кладочный', u:'м³', q:0.05, p:5500, sup:'Мосбетон / Петрович / Основит'},
+    {n:'Сетка, связи', u:'м²', q:1, p:80, sup:'Петрович / ВсеИнструменты'}
+  ]},
+  {n:'Подшивка софитов, отливы', u:'м.п.', st:'Фасад', v:42, work:600, nh:0.65, mats:[
+    {n:'Софит', u:'м²', q:1, p:450, sup:'Петрович / Металл Профиль / Grand Line'},
+    {n:'Планка, крепёж', u:'м.п.', q:1, p:180, sup:'Петрович / Металл Профиль'}
+  ]},
+  {n:'Монтаж водосточной системы', u:'м.п.', st:'Фасад', v:42, work:500, nh:0.55, mats:[
+    {n:'Труба, желоб', u:'м.п.', q:1, p:1300, sup:'Петрович / Металл Профиль / Grand Line'},
+    {n:'Кронштейны, крепёж', u:'м.п.', q:1, p:250, sup:'Петрович / ВсеИнструменты'}
+  ]},
+  {n:'Окна и двери, монтаж', u:'шт', st:'Фасад', v:8, work:3500, nh:2.4, mats:[
+    {n:'Монтажный комплект (пена, лента, крепёж)', u:'шт', q:1, p:1500, sup:'Петрович / ВсеИнструменты'}
+  ]}
  ]},
  {id:'uchastok', title:'Участок', rows:[
-  {n:'Вертикальная планировка, выравнивание', u:'м²', p:400, st:'Участок и благоустройство', v:200},
-  {n:'Дорожки из тротуарной плитки', u:'м²', p:2800, st:'Участок и благоустройство', v:60},
-  {n:'Установка бордюров', u:'м.п.', p:650, st:'Участок и благоустройство', v:80},
-  {n:'Парковочная площадка', u:'м²', p:2600, st:'Участок и благоустройство', v:30},
-  {n:'Газон рулонный', u:'м²', p:450, st:'Участок и благоустройство', v:200},
-  {n:'Посадка кустарников и деревьев', u:'шт', p:2500, st:'Участок и благоустройство', v:15},
-  {n:'Забор (профиль/кирпичные столбы)', u:'м.п.', p:4200, st:'Участок и благоустройство', v:80}
+  {n:'Вертикальная планировка, выравнивание', u:'м²', st:'Участок и благоустройство', v:200, work:250, nh:0.12, mats:[]},
+  {n:'Дорожки из тротуарной плитки', u:'м²', st:'Участок и благоустройство', v:60, work:900, nh:0.9, mats:[
+    {n:'Плитка тротуарная', u:'м²', q:1.05, p:900, sup:'БРУ-1 / Петрович / СтройПарк'},
+    {n:'Основание (песок, цемент)', u:'м²', q:1, p:350, sup:'Мосбетон / Петрович / СтройПарк'},
+    {n:'Бордюр', u:'м.п.', q:1, p:420, sup:'БРУ-1 / Петрович / СтройПарк'}
+  ]},
+  {n:'Установка бордюров', u:'м.п.', st:'Участок и благоустройство', v:80, work:280, nh:0.35, mats:[
+    {n:'Бордюр', u:'м.п.', q:1.05, p:450, sup:'БРУ-1 / Петрович / СтройПарк'},
+    {n:'Бетон B15', u:'м³', q:0.04, p:7000, sup:'Мосбетон / Бетон-База'}
+  ]},
+  {n:'Парковочная площадка', u:'м²', st:'Участок и благоустройство', v:30, work:800, nh:0.85, mats:[
+    {n:'Плитка парковочная', u:'м²', q:1.05, p:950, sup:'БРУ-1 / Петрович / СтройПарк'},
+    {n:'Основание (песок, щебень)', u:'м²', q:1, p:380, sup:'Мосбетон / Петрович / СтройПарк'},
+    {n:'Бордюр', u:'м.п.', q:1, p:400, sup:'БРУ-1 / Петрович / СтройПарк'}
+  ]},
+  {n:'Газон рулонный', u:'м²', st:'Участок и благоустройство', v:200, work:180, nh:0.15, mats:[
+    {n:'Газон рулонный', u:'м²', q:1.05, p:180, sup:'Питомник Савватеевых / Greensad / Gardener'},
+    {n:'Грунт, удобрение', u:'м²', q:1, p:60, sup:'Питомник Савватеевых / Петрович / Greensad'}
+  ]},
+  {n:'Посадка кустарников и деревьев', u:'шт', st:'Участок и благоустройство', v:15, work:800, nh:0.8, mats:[
+    {n:'Саженец', u:'шт', q:1, p:3500, sup:'Питомник Савватеевых / Greensad / Gardener'},
+    {n:'Грунт, подкормка', u:'шт', q:1, p:300, sup:'Питомник Савватеевых / Greensad'}
+  ]},
+  {n:'Забор (профиль/кирпичные столбы)', u:'м.п.', st:'Участок и благоустройство', v:80, work:1200, nh:1.4, mats:[
+    {n:'Профлист / штакетник', u:'м²', q:1, p:800, sup:'Петрович / Металл Профиль / Grand Line'},
+    {n:'Столбы, лаги, крепёж', u:'м.п.', q:1, p:800, sup:'Петрович / СтройПарк / Металл Профиль'},
+    {n:'Бетон B15 (под столбы)', u:'м³', q:0.03, p:7000, sup:'Мосбетон / Бетон-База'}
+  ]}
  ]}
 ];
+
 const STAGES = ['Подготовительные работы','Фундамент','Коробка и перекрытия','Кровля','Фасад','Инженерные сети','Отделочные работы','Участок и благоустройство'];
 const fmt = n => Math.round(n).toLocaleString('ru-RU');
+function fmtQty(n){
+  if (n === 0) return '0';
+  if (Math.abs(n) >= 1000) return Math.round(n).toLocaleString('ru-RU');
+  if (Math.abs(n) >= 100) return n.toLocaleString('ru-RU', {maximumFractionDigits: 0});
+  if (Math.abs(n) >= 1) return n.toLocaleString('ru-RU', {maximumFractionDigits: 2});
+  return n.toLocaleString('ru-RU', {maximumFractionDigits: 3});
+}
+function rowData(r, v){
+  const workCost = v * (r.work || 0);
+  const nhTotal = v * (r.nh || 0);
+  let matCost = 0;
+  (r.mats || []).forEach(m => { matCost += v * m.q * m.p; });
+  return {workCost, matCost, nhTotal, total: workCost + matCost};
+}
+
+/* инициализация строк «Дом (коробка)» по дефолтной технологии */
+CALCS[0].rows = getHouseRows();
+
 const tabs = document.getElementById('calc-tabs');
 const panes = document.getElementById('calc-panes');
 CALCS.forEach((c, ci) => {
   tabs.insertAdjacentHTML('beforeend', '<button class="wf-btn'+(ci===0?' active':'')+'" data-c="'+c.id+'">'+c.title+'</button>');
   const rows = c.rows.map((r, ri) =>
-    '<tr data-st="'+r.st+'"><td>'+r.n+'</td><td>'+r.u+'</td>'+
+    '<tr class="main" data-st="'+r.st+'">'+
+    '<td>'+r.n+'</td>'+
+    '<td>'+r.u+'</td>'+
     '<td><input type="number" min="0" step="0.1" data-i="'+ri+'" value="'+(r.v||0)+'"></td>'+
-    '<td class="num">'+fmt(r.p)+'</td><td class="num sum-cell">0</td></tr>').join('');
+    '<td class="num nh-cell">0</td>'+
+    '<td class="num work-cell">0</td>'+
+    '<td class="num mat-cell">0</td>'+
+    '<td class="num total-cell">0</td>'+
+    '</tr>').join('');
   panes.insertAdjacentHTML('beforeend',
     '<div class="calc-pane'+(ci===0?' on':'')+'" id="pane-'+c.id+'">'+
-    '<table><thead><tr><th>Наименование</th><th>Ед.</th><th>Объём</th><th class="num">Цена, ₽</th><th class="num">Сумма, ₽</th></tr></thead>'+
+    (c.id === 'house' ? techSelectorHTML() : '') +
+    '<table><thead><tr>'+
+      '<th>Наименование работ</th><th>Ед.</th><th>Объём</th>'+
+      '<th class="num">Нормочасы</th>'+
+      '<th class="num">Работа, ₽</th>'+
+      '<th class="num">Материалы, ₽</th>'+
+      '<th class="num">Итого, ₽</th>'+
+    '</tr></thead>'+
     '<tbody>'+rows+'</tbody>'+
-    '<tfoot><tr><td colspan="4">Итого по разделу «'+c.title+'»</td><td class="num" id="tot-'+c.id+'">0</td></tr></tfoot></table>'+
+    '<tfoot><tr>'+
+      '<td colspan="3">Итого по разделу «'+c.title+'»</td>'+
+      '<td class="num" id="nh-'+c.id+'">0</td>'+
+      '<td class="num" id="work-'+c.id+'">0</td>'+
+      '<td class="num" id="mat-'+c.id+'">0</td>'+
+      '<td class="num" id="tot-'+c.id+'">0</td>'+
+    '</tr></tfoot></table>'+
+    '<div class="sec-totals">'+
+      '<div class="item"><span class="lbl">Работа</span><span class="val" id="st-work-'+c.id+'">0 ₽</span></div>'+
+      '<div class="item"><span class="lbl">Материалы</span><span class="val accent" id="st-mat-'+c.id+'">0 ₽</span></div>'+
+      '<div class="item"><span class="lbl">Нормочасы</span><span class="val" id="st-nh-'+c.id+'">0</span></div>'+
+      '<div class="item"><span class="lbl">Итого по разделу</span><span class="val big" id="st-tot-'+c.id+'">0 ₽</span></div>'+
+    '</div>'+
     '<div class="actions">'+
-    '<button class="btn" data-prev="'+c.id+'">Показать смету</button>'+
-    '<button class="btn ghost" data-csv="'+c.id+'">Выгрузить смету (CSV)</button></div>'+
-    '<div class="preview" id="prev-'+c.id+'"></div></div>');
+      '<button class="btn" data-prev="'+c.id+'">Показать смету</button>'+
+      '<button class="btn ghost" data-csv="'+c.id+'">Выгрузить смету (CSV)</button>'+
+    '</div>'+
+    '<div class="preview" id="prev-'+c.id+'"></div>'+
+    '</div>');
 });
+
 tabs.onclick = e => {
   const b = e.target.closest('[data-c]'); if (!b) return;
   tabs.querySelectorAll('.wf-btn').forEach(x => x.classList.remove('active'));
@@ -476,46 +916,263 @@ tabs.onclick = e => {
   panes.querySelectorAll('.calc-pane').forEach(p => p.classList.remove('on'));
   document.getElementById('pane-'+b.dataset.c).classList.add('on');
 };
-function sectionTotal(id){
-  const pane = document.getElementById('pane-'+id);
+
+function recalcSection(id){
   const c = CALCS.find(x => x.id === id);
-  let s = 0;
-  pane.querySelectorAll('tbody tr').forEach((tr, ri) => {
+  const pane = document.getElementById('pane-'+id);
+  if (!pane) return {work: 0, mat: 0, nh: 0, total: 0};
+  let sw=0, sm=0, sn=0;
+  pane.querySelectorAll('tbody tr.main').forEach((tr, ri) => {
     const q = parseFloat(tr.querySelector('input').value) || 0;
-    const sum = q * c.rows[ri].p;
-    tr.querySelector('.sum-cell').textContent = fmt(sum);
-    s += sum;
+    const d = rowData(c.rows[ri], q);
+    tr.querySelector('.nh-cell').textContent = fmtQty(d.nhTotal);
+    tr.querySelector('.work-cell').textContent = fmt(d.workCost);
+    tr.querySelector('.mat-cell').textContent = fmt(d.matCost);
+    tr.querySelector('.total-cell').textContent = fmt(d.total);
+    sw += d.workCost; sm += d.matCost; sn += d.nhTotal;
   });
-  document.getElementById('tot-'+id).textContent = fmt(s);
-  return s;
+  document.getElementById('nh-'+id).textContent = fmtQty(sn);
+  document.getElementById('work-'+id).textContent = fmt(sw);
+  document.getElementById('mat-'+id).textContent = fmt(sm);
+  document.getElementById('tot-'+id).textContent = fmt(sw + sm);
+  document.getElementById('st-work-'+id).textContent = fmt(sw) + ' ₽';
+  document.getElementById('st-mat-'+id).textContent = fmt(sm) + ' ₽';
+  document.getElementById('st-nh-'+id).textContent = fmtQty(sn) + ' мч';
+  document.getElementById('st-tot-'+id).textContent = fmt(sw + sm) + ' ₽';
+  return {work: sw, mat: sm, nh: sn, total: sw + sm};
 }
 function allTotals(){
   const t = {};
-  CALCS.forEach(c => t[c.id] = sectionTotal(c.id));
+  CALCS.forEach(c => t[c.id] = recalcSection(c.id));
   return t;
 }
 function stagesData(){
-  const st = {}; STAGES.forEach(s => st[s] = 0);
-  CALCS.forEach(c => c.rows.forEach((r, ri) => {
+  const st = {};
+  STAGES.forEach(s => st[s] = {work:0, mat:0, nh:0, total:0});
+  CALCS.forEach(c => {
     const pane = document.getElementById('pane-'+c.id);
-    const q = parseFloat(pane.querySelectorAll('tbody tr')[ri].querySelector('input').value) || 0;
-    if (q) st[r.st] += q * r.p;
-  }));
+    if (!pane) return;
+    const rows = pane.querySelectorAll('tbody tr.main');
+    rows.forEach((tr, ri) => {
+      const r = c.rows[ri];
+      const q = parseFloat(tr.querySelector('input').value) || 0;
+      if (!q) return;
+      const d = rowData(r, q);
+      if (!st[r.st]) st[r.st] = {work:0, mat:0, nh:0, total:0};
+      st[r.st].work += d.workCost;
+      st[r.st].mat += d.matCost;
+      st[r.st].nh += d.nhTotal;
+      st[r.st].total += d.total;
+    });
+  });
   return st;
 }
 function renderStages(){
   const st = stagesData();
-  let sum = 0;
+  let sWork=0, sMat=0, sNh=0, sPZ=0;
   document.querySelector('#stages-table tbody').innerHTML = STAGES.map(s => {
-    sum += st[s];
-    return '<tr><td>'+s+'</td><td class="num">'+fmt(st[s])+'</td></tr>';
+    const d = st[s] || {work:0, mat:0, nh:0, total:0};
+    sWork += d.work; sMat += d.mat; sNh += d.nh; sPZ += d.total;
+    return '<tr>'+
+      '<td>'+s+'</td>'+
+      '<td class="num">'+fmtQty(d.nh)+'</td>'+
+      '<td class="num">'+fmt(d.work)+'</td>'+
+      '<td class="num">'+fmt(d.mat)+'</td>'+
+      '<td class="num"><b>'+fmt(d.total)+'</b></td>'+
+    '</tr>';
   }).join('');
-  const nad = sum * 0.05;
-  document.getElementById('st-nadzor').textContent = fmt(nad);
-  document.getElementById('st-total').textContent = fmt(sum + nad);
-  return sum + nad;
+  return {work: sWork, mat: sMat, nh: sNh, PZ: sPZ};
 }
-panes.addEventListener('input', e => { if (e.target.matches('input')) { allTotals(); renderStages(); } });
+
+function renderAccruals(){
+  const base = renderStages();
+  const PZ = base.PZ;
+  const matTotal = base.mat;
+  const workTotal = base.work;
+
+  const transport    = matTotal * 0.03;
+  const overhead     = PZ * 0.12;
+  const profit       = (PZ + overhead) * 0.10;
+  const winter       = PZ * 0.02;
+  const baseForCont  = PZ + transport + overhead + profit + winter;
+  const contingency  = baseForCont * 0.02;
+  const supervision  = PZ * 0.05;
+
+  const accrualSum   = transport + overhead + profit + winter + contingency;
+  const totalNoVat   = PZ + accrualSum + supervision;
+
+  const taxMode = (document.querySelector('input[name="tax-mode"]:checked') || {}).value || 'usn';
+  const vat = taxMode === 'osno' ? totalNoVat * 0.20 : 0;
+  const grandTotal = totalNoVat + vat;
+
+  const tbody = document.querySelector('#accrual-table tbody');
+  tbody.innerHTML =
+    '<tr class="accrual-head"><td colspan="2">Прямые затраты</td></tr>' +
+    '<tr><td>Работа</td><td>'+fmt(workTotal)+'</td></tr>' +
+    '<tr><td>Материалы</td><td>'+fmt(matTotal)+'</td></tr>' +
+    '<tr class="accrual-subtotal"><td>Итого прямые затраты</td><td>'+fmt(PZ)+'</td></tr>' +
+
+    '<tr class="accrual-head"><td colspan="2">Начисления</td></tr>' +
+    '<tr><td>Транспортные расходы<span class="accrual-rate">3% от материалов</span></td><td>'+fmt(transport)+'</td></tr>' +
+    '<tr><td>Накладные расходы<span class="accrual-rate">12% от ПЗ</span></td><td>'+fmt(overhead)+'</td></tr>' +
+    '<tr><td>Сметная прибыль<span class="accrual-rate">10% от ПЗ + НР</span></td><td>'+fmt(profit)+'</td></tr>' +
+    '<tr><td>Зимнее удорожание и временные здания<span class="accrual-rate">2% от ПЗ</span></td><td>'+fmt(winter)+'</td></tr>' +
+    '<tr><td>Непредвиденные расходы<span class="accrual-rate">2% от итога</span></td><td>'+fmt(contingency)+'</td></tr>' +
+    '<tr class="accrual-subtotal"><td>Итого начисления</td><td>'+fmt(accrualSum)+'</td></tr>' +
+
+    '<tr class="accrual-head"><td colspan="2">Дополнительные услуги</td></tr>' +
+    '<tr><td>Технический надзор<span class="accrual-rate">5% от ПЗ</span></td><td>'+fmt(supervision)+'</td></tr>' +
+
+    '<tr class="accrual-subtotal"><td>Итого без НДС</td><td>'+fmt(totalNoVat)+'</td></tr>' +
+    '<tr><td>НДС'+(taxMode === 'osno' ? ' (20%)' : ' (УСН, 0%)')+'</td><td>'+(taxMode === 'osno' ? fmt(vat) : '—')+'</td></tr>' +
+    '<tr class="accrual-grand"><td>ИТОГО ПО ПРОЕКТУ</td><td>'+fmt(grandTotal)+'</td></tr>';
+
+  return {
+    workTotal, matTotal, PZ,
+    transport, overhead, profit, winter, contingency, supervision,
+    accrualSum, totalNoVat, vat, grandTotal, taxMode
+  };
+}
+
+/* ---------- ГРАФИК РАБОТ ---------- */
+const SCHED_GROUPS = [
+  {label:'Строительство', cls:'build', color:'#2c3e50', items:['Подготовительные работы','Фундамент','Коробка и перекрытия','Кровля']},
+  {label:'Отделка и инженерия', cls:'finish', color:'#b3793d', items:['Фасад','Инженерные сети','Отделочные работы']},
+  {label:'Благоустройство', cls:'land', color:'#7c9a7a', items:['Участок и благоустройство']}
+];
+function fmtDate(d){ return d.toLocaleDateString('ru-RU', {day:'2-digit', month:'2-digit', year:'numeric'}); }
+function fmtDateShort(d){ return d.toLocaleDateString('ru-RU', {day:'2-digit', month:'2-digit'}); }
+
+function scheduleData(){
+  const st = stagesData();
+  const crew = Math.max(1, parseInt(document.getElementById('sched-crew').value) || 4);
+  const startStr = document.getElementById('sched-start').value;
+  const start = startStr ? new Date(startStr + 'T00:00:00') : new Date();
+  start.setHours(0,0,0,0);
+  let cursor = new Date(start);
+  const rows = [];
+  STAGES.forEach(s => {
+    const d = st[s];
+    if (!d || d.total <= 0) return;
+    const days = Math.max(2, Math.ceil((d.nh || 0) / (crew * 8)));
+    const finish = new Date(cursor);
+    finish.setDate(finish.getDate() + days);
+    rows.push({
+      stage: s, nh: d.nh, days,
+      start: new Date(cursor), finish,
+      cost: d.total,
+      startOffset: Math.round((cursor - start) / 86400000)
+    });
+    cursor = finish;
+  });
+  const totalDays = Math.max(1, Math.round((cursor - start) / 86400000));
+  return {rows, start, finish: cursor, totalDays, crew};
+}
+
+function renderSchedule(){
+  const {rows, start, finish, totalDays, crew} = scheduleData();
+  const gantt = document.getElementById('gantt');
+  const tbody = document.querySelector('#sched-table tbody');
+  const summary = document.getElementById('sched-summary');
+  const legend = document.getElementById('gantt-legend');
+
+  if (!rows.length) {
+    gantt.innerHTML = '<div class="gantt-empty">Заполните объёмы в калькуляторах — график построится автоматически.</div>';
+    tbody.innerHTML = '<tr><td colspan="6" style="text-align:center;color:var(--ink2);font-style:italic">Нет данных для построения графика</td></tr>';
+    summary.textContent = '';
+    legend.innerHTML = '';
+    return;
+  }
+
+  legend.innerHTML = SCHED_GROUPS.map(g =>
+    '<span><i style="background:'+g.color+'"></i>'+g.label+'</span>'
+  ).join('');
+
+  summary.innerHTML = 'Итого: <b>' + totalDays + ' дн.</b> · ' +
+    fmtDate(start) + ' — ' + fmtDate(finish) + ' · бригада ' + crew + ' чел.';
+
+  const N = 6;
+  const step = Math.max(1, Math.round(totalDays / N));
+  const marks = [];
+  for (let i = 0; i <= N; i++) {
+    const d = new Date(start);
+    d.setDate(d.getDate() + i * step);
+    marks.push(fmtDateShort(d));
+  }
+  let html = '<div class="gantt-row-head"><div class="glabel">Этап</div><div class="gantt-scale">' +
+    marks.map(m => '<span>' + m + '</span>').join('') +
+    '</div></div>';
+
+  const today = new Date(); today.setHours(0,0,0,0);
+  const todayPct = (today >= start && today <= finish)
+    ? ((today - start) / (totalDays * 86400000)) * 100
+    : -1;
+
+  SCHED_GROUPS.forEach(grp => {
+    const grpRows = rows.filter(r => grp.items.includes(r.stage));
+    if (!grpRows.length) return;
+    html += '<div class="gantt-group gantt-group--'+grp.cls+'">'+grp.label+'</div>';
+    grpRows.forEach(r => {
+      const leftPct = totalDays ? (r.startOffset / totalDays) * 100 : 0;
+      const widthPct = totalDays ? (r.days / totalDays) * 100 : 100;
+      html += '<div class="gantt-row">' +
+        '<div class="glabel">'+r.stage+'</div>' +
+        '<div class="gtrack">' +
+          (todayPct >= 0 ? '<div class="gtoday" style="left:'+todayPct+'%"></div>' : '') +
+          '<div class="gbar" style="left:'+leftPct+'%;width:'+Math.max(1.5, widthPct)+'%;background:'+grp.color+'">' +
+            '<span class="gbar-days">'+r.days+' дн.</span>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+    });
+  });
+  gantt.innerHTML = html;
+
+  let tb = '';
+  SCHED_GROUPS.forEach(grp => {
+    const grpRows = rows.filter(r => grp.items.includes(r.stage));
+    if (!grpRows.length) return;
+    tb += '<tr class="grp-row"><td colspan="6">'+grp.label+'</td></tr>';
+    grpRows.forEach(r => {
+      tb += '<tr>' +
+        '<td>'+r.stage+'</td>' +
+        '<td class="num">'+fmtQty(r.nh)+'</td>' +
+        '<td class="num">'+r.days+'</td>' +
+        '<td>'+fmtDate(r.start)+'</td>' +
+        '<td>'+fmtDate(r.finish)+'</td>' +
+        '<td class="num">'+fmt(r.cost)+'</td>' +
+      '</tr>';
+    });
+  });
+  const totalNh = rows.reduce((s, r) => s + (r.nh || 0), 0);
+  const totalCost = rows.reduce((s, r) => s + r.cost, 0);
+  tb += '<tr class="total-row">' +
+    '<td>Итого по проекту</td>' +
+    '<td class="num">'+fmtQty(totalNh)+'</td>' +
+    '<td class="num">'+totalDays+'</td>' +
+    '<td>'+fmtDate(start)+'</td>' +
+    '<td>'+fmtDate(finish)+'</td>' +
+    '<td class="num">'+fmt(totalCost)+'</td>' +
+  '</tr>';
+  tbody.innerHTML = tb;
+}
+
+panes.addEventListener('input', e => {
+  if (!e.target.matches('input')) return;
+  const pane = e.target.closest('.calc-pane');
+  const id = pane.id.replace('pane-', '');
+  recalcSection(id);
+  renderAccruals();
+  renderSchedule();
+});
+document.querySelectorAll('input[name="tax-mode"]').forEach(r => {
+  r.addEventListener('change', () => renderAccruals());
+});
+document.addEventListener('change', e => {
+  if (e.target && ['tech-foundation','tech-walls','tech-roof'].includes(e.target.id)) {
+    rebuildHousePane();
+  }
+});
 panes.addEventListener('click', e => {
   const pv = e.target.closest('[data-prev]');
   const csv = e.target.closest('[data-csv]');
@@ -523,28 +1180,230 @@ panes.addEventListener('click', e => {
     const id = pv.dataset.prev;
     const p = document.getElementById('prev-'+id);
     p.classList.toggle('on');
-    p.innerHTML = 'Итого по разделу «'+CALCS.find(c=>c.id===id).title+'»: <b>'+fmt(sectionTotal(id))+' ₽</b>. Полная разбивка — после отправки заявки или в выгрузке CSV.';
+    if (p.classList.contains('on')) {
+      p.innerHTML = renderPreview(id);
+    }
   }
-  if (csv) exportCSV([CALCS.find(c=>c.id===csv.dataset.csv)]);
+  if (csv) exportSectionCSV(csv.dataset.csv);
 });
-document.getElementById('transfer-btn').onclick = () => { renderStages(); document.getElementById('stages-table').scrollIntoView({block:'center',behavior:'smooth'}); };
-function exportCSV(list){
-  const rows = [['Раздел','Наименование','Ед.','Объём','Цена, ₽','Сумма, ₽']];
-  list.forEach(c => {
-    const pane = document.getElementById('pane-'+c.id);
-    c.rows.forEach((r, ri) => {
-      const q = (parseFloat(pane.querySelectorAll('tbody tr')[ri].querySelector('input').value) || 0).toString().replace('.', ',');
-      rows.push([c.title, r.n, r.u, q, r.p, Math.round(q.replace(',','.')*r.p)]);
+document.getElementById('transfer-btn').onclick = () => {
+  renderAccruals();
+  document.querySelector('.accrual-card').scrollIntoView({block:'start', behavior:'smooth'});
+};
+document.getElementById('export-all-btn').onclick = () => exportAllCSV();
+
+function renderPreview(id){
+  const c = CALCS.find(x => x.id === id);
+  const pane = document.getElementById('pane-'+id);
+  const rows = pane.querySelectorAll('tbody tr.main');
+  let sw=0, sm=0, sn=0;
+  const matAgg = {};
+  rows.forEach((tr, ri) => {
+    const r = c.rows[ri];
+    const q = parseFloat(tr.querySelector('input').value) || 0;
+    if (!q) return;
+    const d = rowData(r, q);
+    sw += d.workCost; sm += d.matCost; sn += d.nhTotal;
+    (r.mats || []).forEach(m => {
+      const qty = q * m.q;
+      const sum = qty * m.p;
+      const key = m.n + '|' + m.u;
+      if (!matAgg[key]) matAgg[key] = {name: m.n, unit: m.u, qty: 0, sum: 0, sups: new Set()};
+      matAgg[key].qty += qty;
+      matAgg[key].sum += sum;
+      if (m.sup) m.sup.split('/').forEach(s => matAgg[key].sups.add(s.trim()));
     });
-    rows.push([c.title, 'ИТОГО', '', '', '', Math.round(sectionTotal(c.id))]);
   });
-  const csv = '\ufeff' + rows.map(r => r.map(v => '"'+String(v).replace(/"/g,'""')+'"').join(';')).join('\r\n');
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob([csv], {type:'text/csv;charset=utf-8'}));
-  a.download = 'smeta-kvarcit.csv';
-  a.click(); URL.revokeObjectURL(a.href);
+  let html = '';
+  html += '<div class="pv-head">Смета по разделу «'+c.title+'»</div>';
+  html += '<div class="pv-totals">';
+  html += '<div class="pv-row"><span>Работа</span><span>'+fmt(sw)+' ₽</span></div>';
+  html += '<div class="pv-row"><span>Материалы</span><span>'+fmt(sm)+' ₽</span></div>';
+  html += '<div class="pv-row"><span>Нормочасы</span><span>'+fmtQty(sn)+' мч</span></div>';
+  html += '<div class="pv-total"><span>Итого по разделу</span><span>'+fmt(sw + sm)+' ₽</span></div>';
+  html += '</div>';
+  const mats = Object.values(matAgg);
+  if (mats.length) {
+    html += '<div class="pv-mats-title">Материалы (сводно по разделу)</div>';
+    html += '<table class="mat-summary"><thead><tr>'+
+      '<th>Материал</th><th>Ед.</th><th class="num">Объём</th>'+
+      '<th class="num">Цена за ед., ₽</th><th class="num">Сумма, ₽</th>'+
+      '<th>Возможные поставщики</th>'+
+    '</tr></thead><tbody>';
+    mats.forEach(m => {
+      const sups = Array.from(m.sups).join(' / ') || '—';
+      html += '<tr><td>'+m.name+'</td><td>'+m.unit+'</td>'+
+        '<td class="num">'+fmtQty(m.qty)+'</td>'+
+        '<td class="num">'+fmt(m.sum / m.qty)+'</td>'+
+        '<td class="num">'+fmt(m.sum)+'</td>'+
+        '<td class="sup-cell">'+sups+'</td></tr>';
+    });
+    html += '</tbody></table>';
+    html += '<div class="pv-empty" style="margin-top:8px">Цены ориентировочные (Москва и МО). Поставщики — возможные варианты, актуальные цены уточняются при закупке.</div>';
+  } else {
+    html += '<div class="pv-empty">По этому разделу материалы не учтены (только работы).</div>';
+  }
+  html += '<div class="pv-empty" style="margin-top:8px">Детализация по видам работ и подвидам — в выгрузке CSV.</div>';
+  return html;
 }
-document.getElementById('export-all-btn').onclick = () => exportCSV(CALCS);
+
+/* ---------- CSV ---------- */
+function toCSV(rows){
+  return '\ufeff' + rows.map(row => row.map(v => {
+    const s = String(v === null || v === undefined ? '' : v);
+    return '"' + s.replace(/"/g, '""') + '"';
+  }).join(';')).join('\r\n');
+}
+function downloadBlob(content, filename){
+  const blob = new Blob([content], {type: 'text/csv;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = filename;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+function exportSectionCSV(id){
+  const c = CALCS.find(x => x.id === id);
+  const pane = document.getElementById('pane-'+id);
+  const rows = pane.querySelectorAll('tbody tr.main');
+  const L = [];
+  L.push(['КВАРЦИТ — СМЕТА ПО РАЗДЕЛУ «' + c.title + '»']);
+  L.push(['Дата формирования: ' + new Date().toLocaleString('ru-RU')]);
+  L.push([]);
+  L.push(['БЛОК 1. РАБОТЫ И МАТЕРИАЛЫ ПО ВИДАМ']);
+  L.push(['Этап','Вид работ','Ед.','Объём','Нормочасы/ед.','Нормочасы всего','Работа ₽/ед.','Работа всего ₽','Материалы всего ₽','Итого ₽']);
+  let tw=0, tm=0, tn=0;
+  rows.forEach((tr, ri) => {
+    const r = c.rows[ri];
+    const q = parseFloat(tr.querySelector('input').value) || 0;
+    const d = rowData(r, q);
+    tw += d.workCost; tm += d.matCost; tn += d.nhTotal;
+    L.push([r.st, r.n, r.u, q, r.nh||0, Math.round(d.nhTotal*100)/100, r.work||0, Math.round(d.workCost), Math.round(d.matCost), Math.round(d.total)]);
+  });
+  L.push(['ИТОГО','','','','', Math.round(tn*100)/100,'', Math.round(tw), Math.round(tm), Math.round(tw+tm)]);
+  L.push([]);
+  L.push(['БЛОК 2. ДЕТАЛИЗАЦИЯ МАТЕРИАЛОВ (по видам работ и подвидам)']);
+  L.push(['Этап','Вид работ','Материал','Ед.','Расход на ед. работ','Объём работ','Объём материала','Цена за ед. ₽','Сумма ₽','Возможные поставщики']);
+  rows.forEach((tr, ri) => {
+    const r = c.rows[ri];
+    const q = parseFloat(tr.querySelector('input').value) || 0;
+    if (!q) return;
+    (r.mats || []).forEach(m => {
+      const qty = q * m.q;
+      L.push([r.st, r.n, m.n, m.u, m.q, q, Math.round(qty*1000)/1000, m.p, Math.round(qty*m.p), m.sup || '']);
+    });
+  });
+  L.push(['ИТОГО материалы','','','','','','','','', Math.round(tm), '']);
+  L.push([]);
+  L.push(['ИТОГО ПО РАЗДЕЛУ: работа ' + Math.round(tw) + ' ₽ · материалы ' + Math.round(tm) + ' ₽ · нормочасы ' + Math.round(tn*100)/100 + ' мч · всего ' + Math.round(tw+tm) + ' ₽']);
+  L.push(['Цены ориентировочные (Москва и МО). Поставщики — возможные варианты.']);
+  downloadBlob(toCSV(L), 'smeta-' + id + '.csv');
+}
+function exportAllCSV(){
+  const L = [];
+  L.push(['КВАРЦИТ — СВОДНАЯ ДЕТАЛИЗИРОВАННАЯ СМЕТА']);
+  L.push(['Дата формирования: ' + new Date().toLocaleString('ru-RU')]);
+  L.push([]);
+
+  L.push(['БЛОК 0. СВОДКА ПО РАЗДЕЛАМ']);
+  L.push(['Раздел','Работа ₽','Материалы ₽','Нормочасы','Итого ₽']);
+  let TW=0, TM=0, TN=0;
+  CALCS.forEach(c => {
+    const pane = document.getElementById('pane-'+c.id);
+    const rows = pane.querySelectorAll('tbody tr.main');
+    let sw=0, sm=0, sn=0;
+    rows.forEach((tr, ri) => {
+      const q = parseFloat(tr.querySelector('input').value) || 0;
+      const d = rowData(c.rows[ri], q);
+      sw += d.workCost; sm += d.matCost; sn += d.nhTotal;
+    });
+    L.push([c.title, Math.round(sw), Math.round(sm), Math.round(sn*100)/100, Math.round(sw+sm)]);
+    TW += sw; TM += sm; TN += sn;
+  });
+  L.push(['ИТОГО', Math.round(TW), Math.round(TM), Math.round(TN*100)/100, Math.round(TW+TM)]);
+  L.push([]);
+
+  L.push(['БЛОК 1. РАБОТЫ И МАТЕРИАЛЫ ПО ВИДАМ']);
+  L.push(['Раздел','Этап','Вид работ','Ед.','Объём','Нормочасы/ед.','Нормочасы всего','Работа ₽/ед.','Работа всего ₽','Материалы всего ₽','Итого ₽']);
+  CALCS.forEach(c => {
+    const pane = document.getElementById('pane-'+c.id);
+    const rows = pane.querySelectorAll('tbody tr.main');
+    rows.forEach((tr, ri) => {
+      const r = c.rows[ri];
+      const q = parseFloat(tr.querySelector('input').value) || 0;
+      const d = rowData(r, q);
+      L.push([c.title, r.st, r.n, r.u, q, r.nh||0, Math.round(d.nhTotal*100)/100, r.work||0, Math.round(d.workCost), Math.round(d.matCost), Math.round(d.total)]);
+    });
+  });
+  L.push([]);
+
+  L.push(['БЛОК 2. ДЕТАЛИЗАЦИЯ МАТЕРИАЛОВ (подвиды — с объёмом)']);
+  L.push(['Раздел','Этап','Вид работ','Материал','Ед.','Расход на ед. работ','Объём работ','Объём материала','Цена за ед. ₽','Сумма ₽','Возможные поставщики']);
+  CALCS.forEach(c => {
+    const pane = document.getElementById('pane-'+c.id);
+    const rows = pane.querySelectorAll('tbody tr.main');
+    rows.forEach((tr, ri) => {
+      const r = c.rows[ri];
+      const q = parseFloat(tr.querySelector('input').value) || 0;
+      if (!q) return;
+      (r.mats || []).forEach(m => {
+        const qty = q * m.q;
+        L.push([c.title, r.st, r.n, m.n, m.u, m.q, q, Math.round(qty*1000)/1000, m.p, Math.round(qty*m.p), m.sup || '']);
+      });
+    });
+  });
+  L.push(['ИТОГО материалы','','','','','','','','', Math.round(TM), '']);
+  L.push([]);
+
+  L.push(['БЛОК 3. СВОДКА ПРЯМЫХ ЗАТРАТ ПО ЭТАПАМ']);
+  L.push(['Этап','Нормочасы','Работа ₽','Материалы ₽','Прямые затраты ₽']);
+  const st = stagesData();
+  let sumPZ = 0, sumNH = 0, sumW = 0, sumM = 0;
+  STAGES.forEach(s => {
+    const d = st[s];
+    if (!d || !d.total) return;
+    L.push([s, Math.round(d.nh*100)/100, Math.round(d.work), Math.round(d.mat), Math.round(d.total)]);
+    sumPZ += d.total; sumNH += d.nh; sumW += d.work; sumM += d.mat;
+  });
+  L.push(['Итого прямые затраты', Math.round(sumNH*100)/100, Math.round(sumW), Math.round(sumM), Math.round(sumPZ)]);
+  L.push([]);
+
+  const acc = renderAccruals();
+  L.push(['БЛОК 4. НАЧИСЛЕНИЯ И ИТОГ']);
+  L.push(['Статья','Сумма ₽','Ставка / база']);
+  L.push(['Прямые затраты (ПЗ)', Math.round(acc.PZ), 'работа + материалы']);
+  L.push(['Транспортные расходы', Math.round(acc.transport), '3% от материалов (' + Math.round(acc.matTotal) + ' ₽)']);
+  L.push(['Накладные расходы', Math.round(acc.overhead), '12% от ПЗ']);
+  L.push(['Сметная прибыль', Math.round(acc.profit), '10% от ПЗ + НР']);
+  L.push(['Зимнее удорожание и временные здания', Math.round(acc.winter), '2% от ПЗ']);
+  L.push(['Непредвиденные расходы', Math.round(acc.contingency), '2% от итога без НДС']);
+  L.push(['Технический надзор', Math.round(acc.supervision), '5% от ПЗ']);
+  L.push(['Итого без НДС', Math.round(acc.totalNoVat), '']);
+  L.push(['НДС', Math.round(acc.vat), acc.taxMode === 'osno' ? '20% (ОСНО)' : 'УСН — 0%']);
+  L.push(['ИТОГО ПО ПРОЕКТУ', Math.round(acc.grandTotal), '']);
+  L.push([]);
+
+  const sd = scheduleData();
+  if (sd.rows.length) {
+    L.push(['БЛОК 5. ГРАФИК РАБОТ (предварительный)']);
+    L.push(['Дата старта:', fmtDate(sd.start), 'Дата финиша:', fmtDate(sd.finish), 'Длительность, дн.:', sd.totalDays, 'Бригада, чел.:', sd.crew]);
+    L.push(['Этап','Нормочасы','Длительность, дн.','Старт','Финиш','Прямые затраты ₽']);
+    SCHED_GROUPS.forEach(grp => {
+      const grpRows = sd.rows.filter(r => grp.items.includes(r.stage));
+      if (!grpRows.length) return;
+      L.push(['— ' + grp.label + ' —','','','','','']);
+      grpRows.forEach(r => {
+        L.push([r.stage, Math.round(r.nh*100)/100, r.days, fmtDate(r.start), fmtDate(r.finish), Math.round(r.cost)]);
+      });
+    });
+    L.push(['ИТОГО', Math.round(sd.rows.reduce((s,r)=>s+(r.nh||0),0)*100)/100, sd.totalDays, fmtDate(sd.start), fmtDate(sd.finish), Math.round(sd.rows.reduce((s,r)=>s+r.cost,0))]);
+    L.push([]);
+  }
+
+  L.push(['Примечание: расценки ориентировочные для Москвы и МО. Точная смета — после выезда на объект.']);
+  L.push(['Налоговый режим: ' + (acc.taxMode === 'osno' ? 'ОСНО (НДС 20%)' : 'УСН «доходы минус расходы» (НДС 0%)') + '. С 2025 года при доходах свыше 60 млн ₽/год на УСН появляется обязанность платить НДС (5% или 7%).']);
+  downloadBlob(toCSV(L), 'smeta-kvarcit-full.csv');
+}
 
 /* ---------- ЗАЯВКА И ДОКУМЕНТЫ ---------- */
 const WORKER_URL = 'https://aged-mouse-18c1.saakhayan.workers.dev/';
@@ -560,12 +1419,17 @@ const getReq = () => ({
   type: document.getElementById('r-type').value,
   date: document.getElementById('r-date').value || 'по согласованию',
   desc: document.getElementById('r-desc').value.trim(),
-  amount: parseFloat(document.getElementById('r-amount').value) || 0
+  amount: parseFloat(document.getElementById('r-amount').value) || 0,
+  project: (() => {
+    const f = document.getElementById('r-project').files[0];
+    return f ? f.name + ' (' + (f.size / 1024 / 1024).toFixed(1) + ' МБ)' : '';
+  })()
 });
 const esc = s => String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 document.getElementById('from-smeta-btn').onclick = () => {
-  document.getElementById('r-amount').value = Math.round(renderStages());
+  const acc = renderAccruals();
+  document.getElementById('r-amount').value = Math.round(acc.grandTotal);
 };
 document.getElementById('wa-btn').onclick = () => {
   if (!WA) return;
@@ -608,18 +1472,28 @@ form.addEventListener('submit', async e => {
   m.textContent = 'Отправляем заявку…';
   m.className = 'form-msg on';
 
+  const payloadForWorker = { ...r };
+  if (r.project) {
+    payloadForWorker.desc = (r.desc ? r.desc + '\n\n' : '') + '📎 Проект: ' + r.project;
+  }
+
   try {
     const res = await fetch(WORKER_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(r)
+      body: JSON.stringify(payloadForWorker)
     });
     const data = await res.json();
     if (!res.ok || !data.ok) throw new Error(data.error || 'Ошибка отправки');
 
-    m.textContent = 'Заявка №' + arr.length + ' отправлена! Мы свяжемся с вами в течение рабочего дня.';
+    let okMsg = 'Заявка №' + arr.length + ' отправлена! Мы свяжемся с вами в течение рабочего дня.';
+    if (r.project) {
+      okMsg += ' Проект ' + r.project + ' — пришлите файл на saakhayan@gmail.com или в Telegram @ShvetLana_Akh, чтобы мы посчитали смету по нему.';
+    }
+    m.textContent = okMsg;
     m.className = 'form-msg on';
     form.reset();
+    document.getElementById('r-project-info').textContent = '';
     required.forEach(id => { const el = document.getElementById(id); el.classList.remove('invalid'); el.removeAttribute('aria-invalid'); });
   } catch (err) {
     m.textContent = 'Не удалось отправить заявку. Напишите нам в WhatsApp или на почту.';
@@ -661,7 +1535,7 @@ function rub(n){
   out = out.trim();
   return out.charAt(0).toUpperCase() + out.slice(1) + ' ' + rk;
 }
-/* реквизиты */
+
 const REQ = {
   name: 'ООО «Сервис Эдельвейс» (работает под коммерческим обозначением «Кварцит»)',
   inn: 'ИНН 7751374115, КПП 775101001', ogrn: 'ОГРН 1257700449896',
@@ -687,11 +1561,16 @@ function docSchedule(){
   const st = stagesData();
   const r = getReq();
   const num = reqCount() + 1;
-  let rows = STAGES.filter(s => st[s] > 0).map((s,i) => '<tr><td>'+(i+1)+'</td><td>'+s+'</td><td>[срок по согласованию]</td><td class="num">'+fmt(st[s])+' ₽</td></tr>').join('');
-  if (!rows) rows = '<tr><td colspan="4">Заполните объёмы в калькуляторах — этапы заполнятся автоматически.</td></tr>';
+  let rows = STAGES.filter(s => st[s] && st[s].total > 0).map((s,i) =>
+    '<tr><td>'+(i+1)+'</td><td>'+s+'</td><td>[срок по согласованию]</td>'+
+    '<td class="num">'+fmtQty(st[s].nh)+'</td>'+
+    '<td class="num">'+fmt(st[s].work)+'</td>'+
+    '<td class="num">'+fmt(st[s].mat)+'</td>'+
+    '<td class="num">'+fmt(st[s].total)+'</td></tr>').join('');
+  if (!rows) rows = '<tr><td colspan="7">Заполните объёмы в калькуляторах — этапы заполнятся автоматически.</td></tr>';
   return '<h3>ГРАФИК ПРОИЗВОДСТВА РАБОТ (Приложение №1 к договору № '+num+'-КВ)</h3>'+
   '<p>Объект: '+(esc(r.addr)||'[адрес]')+'. Заказчик: '+(esc(r.name)||'[ФИО]')+'.</p>'+
-  '<table><thead><tr><th>№</th><th>Этап</th><th>Срок</th><th class="num">Стоимость, ₽</th></tr></thead><tbody>'+rows+'</tbody></table>'+
+  '<table><thead><tr><th>№</th><th>Этап</th><th>Срок</th><th class="num">Нормочасы</th><th class="num">Работа, ₽</th><th class="num">Материалы, ₽</th><th class="num">Итого, ₽</th></tr></thead><tbody>'+rows+'</tbody></table>'+
   '<p>Начало работ: '+(esc(r.date)||'по согласованию')+'.</p><p>Подрядчик: ______________ / Шахназарова С. А. /<br>Заказчик: ______________ / '+(esc(r.name)||'[ФИО]')+' /</p>';
 }
 function docAct(){
@@ -782,8 +1661,33 @@ const io = ('IntersectionObserver' in window) ? new IntersectionObserver(es => {
 }, {threshold:.08}) : null;
 document.querySelectorAll('.rv').forEach(el => io ? io.observe(el) : el.classList.add('in'));
 
-/* init */
-allTotals(); renderStages();
+/* ---------- ОБРАБОТКА ФАЙЛА ПРОЕКТА ---------- */
+document.getElementById('r-project').addEventListener('change', e => {
+  const f = e.target.files[0];
+  const info = document.getElementById('r-project-info');
+  if (f) {
+    const mb = (f.size / 1024 / 1024).toFixed(1);
+    info.textContent = f.name + ' · ' + mb + ' МБ · ' +
+      (f.size > 20 * 1024 * 1024
+        ? 'файл большой (>20 МБ) — пришлите отдельно на почту или в Telegram'
+        : 'после отправки заявки пришлите файл на почту или в Telegram для расчёта');
+  } else {
+    info.textContent = '';
+  }
+});
+
+/* ---------- INIT ---------- */
+(function initSchedule(){
+  const el = document.getElementById('sched-start');
+  if (el) {
+    const t = new Date();
+    el.value = t.toISOString().slice(0, 10);
+  }
+  const crew = document.getElementById('sched-crew');
+  if (crew) crew.addEventListener('input', renderSchedule);
+  if (el) el.addEventListener('change', renderSchedule);
+})();
+allTotals(); renderAccruals(); renderSchedule();
 </script>
 </body>
 </html>
